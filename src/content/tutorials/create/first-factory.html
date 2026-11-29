@@ -2,510 +2,372 @@
   <article class="cff-tutorial">
     <header class="cff-hero">
       <div>
-        <p class="cff-eyebrow">De la pierre au fer</p>
-        <h1>Construire une première usine Create</h1>
+        <p class="cff-eyebrow">Ma première usine</p>
+        <h1>Fabriquer du fer à partir de pierre</h1>
         <p>
-          On va partir d’un caillou gratuit et finir avec des <strong>Iron Ingots</strong> et du <strong>Flint</strong>.
-          C’est une vraie petite usine, mais on va la monter morceau par morceau. Comme ça, si un truc refuse de
-          tourner, tu sauras au moins lequel.
+          Tu vas mettre de la pierre dans une meule, laver le gravier obtenu et récupérer des pépites de fer et du
+          silex. Commence avec la pierre de ta mine. Une fois le premier lingot en main, tu pourras ajouter une foreuse
+          qui fournit la pierre en continu, puis un tri automatique.
         </p>
       </div>
     </header>
 
-    <section class="cff-step" id="cff-project" data-phase="Le projet">
+    <section class="cff-step" id="cff-factory-plan" data-phase="Premier lingot">
       <div class="cff-title">
         <span>01</span>
-        <div>
-          <p>Vue d’ensemble</p>
-          <h2>Comprendre la chaîne avant de poser un bloc</h2>
-        </div>
+        <div><h2>Préparer les pièces à l’établi</h2></div>
       </div>
-      <p class="cff-lead">
-        La Cobblestone apparaît gratuitement, devient de la Gravel, prend une grosse douche industrielle puis finit
-        compactée en fer. Le Flint sort au passage sur une branche séparée au lieu de venir boucher le reste de la
-        chaîne.
+      <p>
+        Dans les étapes, le nom anglais entre parenthèses est celui à chercher dans JEI. Survole la pièce et appuie sur
+        <kbd>R</kbd> pour sa recette. Pour voir comment elle se place, maintiens la touche indiquée par
+        <em>Ponder</em> sur l’objet Create.
       </p>
-      <div class="cff-main-flow" aria-label="Chaîne complète de la ferme à fer">
-        <article><b>Cobblestone</b><small>source infinie</small></article>
-        <i>→</i>
-        <article><b>Mechanical Drill</b><small>récolte</small></article>
-        <i>→</i>
-        <article><b>Millstone</b><small>Gravel</small></article>
-        <i>→</i>
-        <article><b>Bulk Washing</b><small>eau + Encased Fan</small></article>
-        <i>→</i>
-        <article class="cff-junction"><b>Iron Nuggets</b><small>12,5 % par Gravel</small></article>
-        <i>→</i>
-        <article><b>Compacting</b><small>9 nuggets</small></article>
-        <i>→</i>
-        <article class="cff-result"><b>Iron Ingot</b><small>stockage final</small></article>
-        <article class="cff-byproduct"><b>Flint</b><small>25 % par Gravel</small></article>
-      </div>
-      <div class="cff-fact-grid">
+      <ol class="cff-number-list">
+        <li>
+          <strong>Fabrique de l’alliage d’andésite (Andesite Alloy).</strong> Dans ta grille 2 × 2, mets une pépite de
+          fer et une andésite sur la première ligne, puis une andésite et une pépite sur la seconde. Tu obtiens un
+          alliage. Un lingot de fer se divise en neuf pépites. Les pépites de zinc conviennent aussi.
+        </li>
+        <li>
+          <strong>Prépare des boîtiers (Andesite Casing).</strong> Pose une bûche au sol. Fais un clic droit dessus avec
+          une hache pour l’écorcer, puis un clic droit sur la bûche écorcée avec un alliage en main. Casse le boîtier
+          obtenu pour l’utiliser à l’établi.
+        </li>
+        <li>
+          <strong>Fabrique les pièces ci-dessous.</strong> Commence par la roue et la presse. Garde quatre lingots de
+          fer pour fabriquer l’hélice du ventilateur à l’étape 2. Prends aussi un seau d’eau, des blocs de construction,
+          un portillon et une pile de pierres grises cassées (<em>Cobblestone</em>).
+        </li>
+      </ol>
+      <div class="cff-shopping-grid">
         <article>
-          <strong>≈ 72 Cobblestones</strong><span>pour obtenir statistiquement les neuf nuggets d’un lingot</span>
+          <b>1 Water Wheel</b
+          ><span>La petite roue à eau. Sa recette utilise un axe (Shaft) entouré de huit planches.</span>
         </article>
         <article>
-          <strong>Production lente</strong><span>mais passive, renouvelable et sans ferme à golems</span>
+          <b>1 Mechanical Press + 1 Depot</b><span>La presse et le plateau sur lequel tu poseras les lingots.</span>
         </article>
         <article>
-          <strong>Une Water Wheel</strong><span>suffit à faire fonctionner ce prototype à sa vitesse normale</span>
+          <b>1 Millstone + 1 Encased Fan</b><span>La meule produit le gravier. Le ventilateur le lave.</span>
+        </article>
+        <article>
+          <b>Shafts, Gearboxes, 1 Cogwheel</b
+          ><span
+            >Des axes droits, des boîtes d’engrenages pour les angles et un petit engrenage pour la meule. Le nombre
+            d’axes dépend de la distance entre tes machines.</span
+          >
         </article>
       </div>
     </section>
 
-    <section class="cff-step" id="cff-factory-plan" data-phase="Préparation">
+    <section class="cff-step" id="cff-power" data-phase="Premier lingot">
       <div class="cff-title">
         <span>02</span>
-        <div>
-          <p>Plan du chantier</p>
-          <h2>Préparer les composants et l’implantation</h2>
-        </div>
+        <div><h2>Faire tourner la roue et presser quatre plaques</h2></div>
       </div>
-      <div class="cff-shopping-grid">
-        <article><b>1 Water Wheel</b><span>la source de rotation du prototype</span></article>
-        <article><b>1 Mechanical Drill</b><span>récolte la Cobblestone régénérée</span></article>
-        <article><b>1 Millstone</b><span>transforme la Cobblestone en Gravel</span></article>
-        <article><b>1 Encased Fan</b><span>lave la Gravel à travers une source d’eau</span></article>
-        <article><b>1 Mechanical Press + 1 Basin</b><span>compactent neuf Iron Nuggets en lingot</span></article>
-        <article>
-          <b>Transmission et logistique</b><span>Shafts, Cogwheels, Belts, Funnels, Chutes et trois stockages</span>
-        </article>
-      </div>
-      <div class="cff-plan" aria-label="Plan fonctionnel de la première usine Create">
-        <div class="cff-plan-row">
-          <b>Surface</b><span>Générateur</span><i>→</i><span>Drill</span><i>→</i><span>Millstone</span><i>→</i
-          ><span>Lavage</span><i>→</i><span>Tri</span><i>→</i><span>Basin + Press</span>
-        </div>
-        <div class="cff-plan-row power">
-          <b>Rotation</b><span>Water Wheel</span><i>→</i
-          ><span>Shaft principal sous le sol ou derrière les machines</span><i>→</i
-          ><span>Branches vers Drill, Millstone, Fan et Press</span>
-        </div>
-      </div>
-      <div class="cff-space-plan">
-        <b>Emplacement conseillé</b
+      <ol class="cff-number-list">
+        <li>
+          Pose la <strong>Water Wheel</strong> debout, comme une roue de moulin. L’un des deux bouts de son axe doit
+          pointer vers ton atelier. Sur le côté de la roue, fais un petit canal avec des blocs et verse l’eau en hauteur
+          pour qu’elle descende le long des pales. Vérifie que la roue tourne.
+        </li>
+        <li>
+          Fais un clic droit avec un <strong>Shaft</strong> sur le bout de l’axe côté atelier. Place la
+          <strong>Mechanical Press</strong> à son extrémité, le piston vers le sol. Le petit axe visible
+          <strong>sur le côté</strong> de la presse doit toucher le Shaft.
+        </li>
+        <li>
+          Sous la presse, laisse <strong>une case d’air</strong>, puis pose le <strong>Depot</strong> dans la case
+          suivante. Si ta presse est trop basse, creuse sous elle. Avec un lingot de fer en main, fais un clic droit sur
+          le plateau. Le piston descend. Récupère la plaque à main vide et recommence pour obtenir quatre
+          <strong>Iron Sheets</strong>.
+        </li>
+        <li>
+          À l’établi, entoure un alliage d’andésite de ces quatre plaques en croix pour fabriquer le
+          <strong>Propeller</strong>. Assemble ensuite, de haut en bas, un Shaft, un Andesite Casing et le Propeller
+          pour obtenir le ventilateur.
+        </li>
+      </ol>
+      <p class="cff-check">
+        <strong>Avant de continuer</strong
         ><span
-          >Réserve environ 12 × 8 blocs. Garde un couloir derrière les machines ou deux blocs sous le sol pour la
-          transmission. La ligne d’objets reste ainsi accessible en surface.</span
+          >Tu as vu le piston frapper un lingot. Tu peux maintenant récupérer le Depot pour le placer devant le
+          ventilateur.</span
         >
-      </div>
-      <p class="cff-warning">
-        <strong>Prévois déjà un peu de fer.</strong> Le Mechanical Drill, l’Encased Fan et la Mechanical Press utilisent
-        des composants en fer. L’usine produira ensuite du fer de manière passive.
       </p>
     </section>
 
-    <section class="cff-step" id="cff-power" data-phase="Construction">
+    <section class="cff-step" id="cff-milling" data-phase="Premier lingot">
       <div class="cff-title">
         <span>03</span>
-        <div>
-          <p>Module énergie</p>
-          <h2>Obtenir une première rotation</h2>
-        </div>
+        <div><h2>Passer la pierre dans la meule</h2></div>
       </div>
-      <div class="cff-build-grid">
-        <article>
-          <b>1</b>
-          <div>
-            <h3>Place la Water Wheel</h3>
-            <p>Son axe doit pointer dans la direction où partira ton réseau mécanique.</p>
-          </div>
-        </article>
-        <article>
-          <b>2</b>
-          <div>
-            <h3>Fais couler l’eau autour</h3>
-            <p>L’eau doit pousser la roue dans un seul sens. Deux courants opposés peuvent annuler son mouvement.</p>
-          </div>
-        </article>
-        <article>
-          <b>3</b>
-          <div>
-            <h3>Ajoute un Shaft</h3>
-            <p>Le premier Shaft doit tourner immédiatement. S’il reste immobile, ne construis pas la suite.</p>
-          </div>
-        </article>
-        <article>
-          <b>4</b>
-          <div>
-            <h3>Regarde avec les Goggles</h3>
-            <p>À sa vitesse normale, la petite roue tourne à 8 RPM et fournit 256 SU.</p>
-          </div>
-        </article>
-      </div>
-      <div class="cff-check">
-        <strong>Test obligatoire</strong
-        ><span>La roue et le premier Shaft tournent continuellement sans intervention du joueur.</span>
-      </div>
+      <ol class="cff-number-list">
+        <li>
+          Prolonge l’axe de la roue par l’autre côté de la presse. Pour monter vers la meule, place une
+          <strong>Vertical Gearbox</strong> au bout du Shaft, avec une face d’axe vers le haut. Tu peux convertir une
+          Gearbox en Vertical Gearbox dans ta grille de fabrication.
+        </li>
+        <li>
+          Pose le <strong>Cogwheel</strong> à plat sur la sortie supérieure. Place la <strong>Millstone</strong> juste à
+          côté, au même niveau que le Cogwheel. Les dents du petit engrenage entraînent le bord de la meule. Garde son
+          dessous libre pour y installer un entonnoir plus tard.
+        </li>
+        <li>
+          Jette une <strong>Cobblestone</strong> sur l’ouverture du dessus avec la touche de jet d’objet. Attends que la
+          meule la broie, puis fais un clic droit à main vide sur la meule. Tu dois récupérer un
+          <strong>Gravel</strong>. Répète avec une pile de pierre pour le test de lavage.
+        </li>
+      </ol>
+      <p class="cff-note">
+        <strong>Pour brancher plusieurs machines sur la roue,</strong> insère une Gearbox horizontale à la place d’un
+        Shaft de ta ligne principale. Une face reçoit la rotation, la face opposée continue la ligne, et une face
+        latérale permet de repartir à angle droit vers le ventilateur.
+      </p>
     </section>
 
-    <section class="cff-step" id="cff-cobble" data-phase="Construction">
+    <section class="cff-step" id="cff-washing" data-phase="Premier lingot">
       <div class="cff-title">
         <span>04</span>
-        <div>
-          <p>Module matière première</p>
-          <h2>Générer et récolter la Cobblestone</h2>
-        </div>
+        <div><h2>Laver le gravier sur le plateau</h2></div>
       </div>
-      <div class="cff-module-layout">
-        <div class="cff-module-diagram" aria-label="Disposition du générateur de Cobblestone">
-          <span class="water">Water</span><i>→</i><span class="stone">Cobblestone</span><i>←</i
-          ><span class="lava">Lava</span> <span class="drill">Mechanical Drill</span><i>→</i
-          ><span class="storage">Belt ou stockage tampon</span>
+      <p>
+        Amène un Shaft jusqu’à l’arrière du <strong>Encased Fan</strong>. Sa grille doit souffler horizontalement vers
+        le gravier. Voici la coupe de côté à reproduire, avec une case par bloc.
+      </p>
+      <figure class="cff-block-plan">
+        <figcaption>Poste de lavage vu de côté · souffle de gauche à droite</figcaption>
+        <table aria-label="Disposition du ventilateur, de l’eau, du portillon et du plateau">
+          <tbody>
+            <tr>
+              <td>Ventilateur →</td>
+              <td>Source d’eau</td>
+              <td>Portillon ouvert</td>
+              <td>Air et gravier posé</td>
+            </tr>
+            <tr>
+              <td>Support</td>
+              <td>Bloc plein</td>
+              <td>Bloc plein</td>
+              <td><strong>Depot</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+      <ol class="cff-number-list">
+        <li>
+          Construis la rangée du bas. Pose le ventilateur, puis le portillon à l’emplacement indiqué. Ouvre le
+          portillon. Encadre les deux côtés de la case d’eau avec des blocs, puis vide ton seau dans la case. Le
+          portillon retient l’eau et laisse passer le souffle jusqu’au plateau.
+        </li>
+        <li>
+          Place-toi devant le portillon, côté plateau. Si le courant t’attire vers le ventilateur, inverse la rotation
+          de cette branche. Par exemple, deux petits Cogwheels côte à côte sur des axes parallèles tournent en sens
+          opposés. Alimente le ventilateur depuis le deuxième.
+        </li>
+        <li>
+          Fais un clic droit sur le Depot avec le gravier. Des particules de lavage apparaissent. Laisse finir le
+          traitement, puis récupère les produits sur le plateau à main vide.
+        </li>
+      </ol>
+      <p>
+        Chaque gravier a <strong>12,5 % de chances de donner une pépite de fer</strong> et
+        <strong>25 % de chances de donner un silex</strong>. Les deux tirages sont indépendants. Un gravier peut
+        disparaître en donnant zéro objet. Pour un premier lingot, compte en moyenne 72 graviers.
+      </p>
+      <p class="cff-check">
+        <strong>Ton premier lingot</strong
+        ><span
+          >Dès que tu as neuf Iron Nuggets, remplis les neuf cases de l’établi avec les pépites. Tu viens de fabriquer
+          du fer à partir de la pierre de ta mine.</span
+        >
+      </p>
+    </section>
+
+    <section class="cff-step" id="cff-cobble" data-phase="Alimentation automatique">
+      <div class="cff-title">
+        <span>05</span>
+        <div><h2>Alimenter la meule avec un générateur de pierre</h2></div>
+      </div>
+      <p>
+        Prépare un <strong>Mechanical Drill</strong>, deux entonnoirs vanilla (<strong>Hoppers</strong>), un seau d’eau
+        et un seau de lave. Construis le canal en pierre, en hauteur au-dessus de la meule. Les deux entonnoirs vont
+        transporter les objets par gravité. Prévois de pouvoir creuser sous le plateau si tu ajoutes les coffres des
+        étapes 6 et 7.
+      </p>
+      <figure class="cff-block-plan">
+        <figcaption>Canal vu de côté · la foreuse arrive de l’avant, face à la case 3</figcaption>
+        <table aria-label="Les quatre cases du générateur">
+          <tbody>
+            <tr>
+              <td>1 · Eau</td>
+              <td>2 · Eau qui descend</td>
+              <td><strong>3 · Pierre à casser</strong></td>
+              <td>4 · Lave</td>
+            </tr>
+            <tr>
+              <td>Fond plein</td>
+              <td>Trou d’un bloc</td>
+              <td>Hopper ↓</td>
+              <td>Fond plein</td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+      <ol class="cff-number-list">
+        <li>
+          Accroupis-toi et pose le premier Hopper sur le dessus de la Millstone, bec vers le bas. C’est le fond de la
+          case 3. Construis autour un canal droit de quatre cases, fermé aux deux extrémités. En case 2, le fond doit
+          être un bloc plus bas que ses voisins, avec un fond et des parois étanches.
+        </li>
+        <li>
+          Verse l’eau en case 1. Elle doit tomber dans le trou en case 2 et laisser la case 3 sèche. Verse ensuite la
+          lave en case 4. Une Cobblestone se forme en case 3. Casse-la à la pioche et vérifie qu’elle se reforme avant
+          de poser le Drill.
+        </li>
+        <li>
+          Remplace une paroi latérale de la case 3 par la foreuse. Sa pointe doit toucher la Cobblestone et son axe
+          arrière doit rester accessible. Relie cet axe à la roue. La pierre récoltée descend par le premier Hopper
+          jusque dans la meule.
+        </li>
+        <li>
+          Place le Depot de lavage un bloc plus bas que la meule et décalé d’une case sur le côté. Accroupis-toi, vise
+          le <strong>flanc du Depot</strong> et pose le deuxième Hopper juste sous la meule. Son bec doit pointer de
+          côté vers le Depot. Garde le souffle aligné avec le dessus du plateau.
+        </li>
+      </ol>
+      <p class="cff-check">
+        <strong>Essai en continu</strong
+        ><span
+          >Vide la meule et le plateau, puis laisse tourner. Le gravier doit arriver sur le Depot tout seul et s’y
+          laver. À ce stade, tu peux déjà récolter les produits à la main.</span
+        >
+      </p>
+    </section>
+
+    <section class="cff-step" id="cff-sorting" data-phase="Avec le laiton">
+      <div class="cff-title">
+        <span>06</span>
+        <div><h2>Séparer le silex et les pépites</h2></div>
+      </div>
+      <p>
+        Pour cette extension, prépare <strong>trois Smart Chutes</strong> (conduits filtrants), un
+        <strong>List Filter</strong>, un double coffre, un coffre à silex et un Hopper. Les Smart Chutes demandent du
+        laiton. Laisse tourner ton premier montage pendant que tu fabriques ces pièces.
+      </p>
+      <ol class="cff-number-list">
+        <li>
+          Garde une pépite et un silex comme modèles. Ouvre le List Filter par clic droit en main. Choisis le mode qui
+          autorise les objets de la liste, ajoute une pépite et un silex, puis valide.
+        </li>
+        <li>
+          Place une Smart Chute juste sous le Depot et un double coffre juste sous la chute. Applique le List Filter sur
+          la petite case de filtre de la chute par clic droit. Le gravier reste ainsi sur le plateau jusqu’à la fin du
+          lavage.
+        </li>
+        <li>
+          Sous la moitié gauche du double coffre, pose une deuxième Smart Chute et règle son filtre avec un silex en
+          main. Mets le coffre à silex dessous. Sous la moitié droite, pose la troisième Smart Chute et règle-la avec
+          une pépite de fer.
+        </li>
+        <li>
+          Pour tester le tri immédiatement, mets une pépite et un silex dans le double coffre. Le silex doit atteindre
+          son coffre et la pépite descendre du côté droit. Passe ensuite au branchement de la presse.
+        </li>
+      </ol>
+    </section>
+
+    <section class="cff-step" id="cff-compacting" data-phase="Avec le laiton">
+      <div class="cff-title">
+        <span>07</span>
+        <div><h2>Mettre les lingots directement en coffre</h2></div>
+      </div>
+      <p>
+        Fabrique un <strong>Basin</strong>, une quatrième <strong>Smart Chute</strong> et un coffre à lingots. Reprends
+        la presse de l’étape 2. Si tu la déplaces, remplace-la par un Shaft pour que la meule continue à tourner.
+      </p>
+      <div class="cff-compacting-layout">
+        <div class="cff-stack-diagram" aria-label="Empilement vertical du compacteur, du haut vers le bas">
+          <article><b>Mechanical Press</b><span>Axe alimenté sur le côté</span></article>
+          <i>↓</i>
+          <article><b>Une case d’air</b><span>Course du piston</span></article>
+          <i>↓</i>
+          <article><b>Basin</b><span>Entrée des pépites par le côté</span></article>
+          <i>↓</i>
+          <article><b>Smart Chute</b><span>Filtre réglé sur Iron Ingot</span></article>
+          <i>↓</i>
+          <article class="cff-result"><b>Coffre à lingots</b></article>
         </div>
         <ol class="cff-instructions">
           <li>
-            Construis d’abord un générateur vanilla et vérifie que le bloc central devient bien de la Cobblestone.
+            Sous la chute à pépites, installe le Hopper avec son bec <strong>dans le flanc du Basin</strong>. Place le
+            Basin à l’extérieur de l’emprise du double coffre pour garder libre la colonne du piston.
           </li>
-          <li>Enferme la lave avec des blocs non inflammables.</li>
-          <li>Place le Mechanical Drill face au bloc central, pointe dirigée vers la Cobblestone.</li>
-          <li>Relie son axe au réseau de la Water Wheel.</li>
-          <li>Récupère les blocs sous ou derrière la zone de forage avec un Belt, un Funnel ou un Hopper.</li>
+          <li>
+            Place la presse deux blocs plus haut que le Basin, puis branche son axe horizontal à la roue. Fais un clic
+            droit avec un lingot de fer sur le filtre de la Smart Chute sous le Basin.
+          </li>
+          <li>
+            Dépose neuf pépites dans le double coffre. Suis-les jusqu’au Basin. Au neuvième objet, la presse doit
+            descendre et le coffre du bas recevoir un lingot.
+          </li>
         </ol>
       </div>
       <p class="cff-check">
-        <strong>Test obligatoire</strong
-        ><span>La Cobblestone se reforme après chaque forage et aucun objet ne brûle dans la lave.</span>
-      </p>
-    </section>
-
-    <section class="cff-step" id="cff-milling" data-phase="Transformation">
-      <div class="cff-title">
-        <span>05</span>
-        <div>
-          <p>Module broyage</p>
-          <h2>Transformer la Cobblestone en Gravel</h2>
-        </div>
-      </div>
-      <div class="cff-machine-explain">
-        <div>
-          <h3>La Millstone possède une entrée et un inventaire interne</h3>
-          <p>
-            Les objets entrent par le dessus. La rotation arrive par un Shaft placé dessous ou par un Cogwheel contre le
-            côté.
-          </p>
-        </div>
-      </div>
-      <div class="cff-process cff-process-three">
-        <article><b>1 Cobblestone</b><span>entrée par le dessus</span></article>
-        <i>→</i>
-        <article><b>Millstone</b><span>250 unités de traitement</span></article>
-        <i>→</i>
-        <article class="cff-result"><b>1 Gravel</b><span>conservée dans la machine</span></article>
-      </div>
-      <div class="cff-two-columns">
-        <article class="cff-card">
-          <h3>Premier essai manuel</h3>
-          <p>
-            Jette quelques Cobblestones sur le dessus. Attends la fin du broyage puis fais un clic droit à main vide
-            pour récupérer la Gravel.
-          </p>
-        </article>
-        <article class="cff-card">
-          <h3>Automatiser la sortie</h3>
-          <p>
-            Place un Andesite Funnel sur un côté ou un Hopper en dessous pour vider l’inventaire interne vers le Belt
-            suivant.
-          </p>
-        </article>
-      </div>
-      <p class="cff-check">
-        <strong>Test obligatoire</strong
-        ><span
-          >Une Cobblestone déposée au-dessus devient une Gravel qui peut être extraite sans casser la Millstone.</span
-        >
-      </p>
-    </section>
-
-    <section class="cff-step" id="cff-washing" data-phase="Transformation">
-      <div class="cff-title">
-        <span>06</span>
-        <div>
-          <p>Module lavage</p>
-          <h2>Laver la Gravel avec un Encased Fan</h2>
-        </div>
-      </div>
-      <p class="cff-lead">
-        Le traitement vient du souffle : l’Encased Fan doit pousser de l’air à travers une source d’eau avant que ce
-        courant atteigne les objets.
-      </p>
-      <div class="cff-wash-diagram" aria-label="Disposition du Bulk Washing">
-        <article><b>Encased Fan</b><span>alimenté par un Shaft</span></article>
-        <i>→</i>
-        <article class="water"><b>Water</b><span>dans le courant d’air</span></article>
-        <i>→</i>
-        <article><b>Gravel sur Belt ou Depot</b><span>reste exposée au souffle</span></article>
-        <i>→</i>
-        <article class="result"><b>Iron Nuggets + Flint</b><span>après les particules de lavage</span></article>
-      </div>
-      <ol class="cff-number-list">
-        <li>Pose le Fan avec sa face ouverte dirigée vers la future zone de traitement.</li>
-        <li>Relie son arrière au réseau rotatif.</li>
-        <li>Maintiens une source d’eau entre le Fan et le Belt sans laisser l’eau envahir l’atelier.</li>
-        <li>Dépose une Gravel à la main sur le Belt ou un Depot.</li>
-        <li>Attends la fin des particules : le résultat est aléatoire.</li>
-      </ol>
-      <div class="cff-probabilities">
-        <article><strong>25 %</strong><span>de chance de produire un Flint</span></article>
-        <article><strong>12,5 %</strong><span>de chance de produire un Iron Nugget</span></article>
-        <article><strong>Indépendantes</strong><span>les deux chances sont calculées séparément</span></article>
-      </div>
-      <p class="cff-check">
-        <strong>Test obligatoire</strong
-        ><span
-          >La Gravel affiche les particules de lavage puis disparaît. Plusieurs essais peuvent être nécessaires avant de
-          voir un Iron Nugget.</span
-        >
-      </p>
-    </section>
-
-    <section class="cff-step" id="cff-compacting" data-phase="Transformation">
-      <div class="cff-title">
-        <span>07</span>
-        <div>
-          <p>Module compactage</p>
-          <h2>Transformer les nuggets en lingots</h2>
-        </div>
-      </div>
-      <div class="cff-compacting-layout">
-        <div class="cff-stack-diagram" aria-label="Montage de la Mechanical Press et de la Basin">
-          <article><b>Mechanical Press</b><span>rotation par le haut</span></article>
-          <i>↓</i>
-          <article><b>Basin</b><span>un bloc sous la Press</span></article>
-          <i>↓</i>
-          <article class="cff-result"><b>Iron Ingot</b><span>sortie latérale filtrée</span></article>
-        </div>
-        <div class="cff-card">
-          <h3>La recette appliquée</h3>
-          <div class="cff-nugget-grid" aria-label="Neuf Iron Nuggets">
-            <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-          </div>
-          <p>
-            Quand la Basin contient neuf Iron Nuggets, la Press descend et applique la recette carrée standard :
-            <strong>9 nuggets → 1 lingot</strong>.
-          </p>
-        </div>
-      </div>
-      <ol class="cff-number-list">
-        <li>Pose la Basin au sol.</li>
-        <li>Place la Mechanical Press exactement un bloc au-dessus.</li>
-        <li>Alimente l’axe supérieur de la Press.</li>
-        <li>Verse au moins neuf Iron Nuggets dans la Basin.</li>
-        <li>Ajoute un Funnel filtré sur Iron Ingot pour extraire le résultat.</li>
-      </ol>
-      <p class="cff-check">
-        <strong>Test obligatoire</strong
-        ><span
-          >Neuf nuggets disparaissent et un Iron Ingot est extrait. Si huit nuggets attendent, tout fonctionne
-          normalement : il en manque simplement un.</span
-        >
-      </p>
-    </section>
-
-    <section class="cff-step" id="cff-connect" data-phase="Assemblage">
-      <div class="cff-title">
-        <span>08</span>
-        <div>
-          <p>Relier les modules</p>
-          <h2>Faire circuler les objets et la rotation</h2>
-        </div>
-      </div>
-      <p class="cff-lead">
-        Imagine deux usines posées l’une sur l’autre. En surface, les objets avancent. Sous le sol ou derrière les murs,
-        les Shafts font tourner tout le bazar. Si tu mélanges les deux partout, le dépannage devient vite infernal.
-      </p>
-      <div class="cff-network-map">
-        <div class="cff-network-row items">
-          <b>Objets</b><span>Drill</span><i>→</i><span>Millstone</span><i>→</i><span>Washing</span><i>→</i
-          ><span>Tri</span><i>→</i><span>Basin</span>
-        </div>
-        <div class="cff-network-row power">
-          <b>Rotation</b><span>Water Wheel</span><i>→</i><span>Shaft principal</span><i>↗</i
-          ><span>Drill · Millstone · Fan · Press</span>
-        </div>
-      </div>
-      <div class="cff-connection-rules">
-        <article>
-          <h3>Pour les objets</h3>
-          <p>
-            Utilise les Belts pour les trajets horizontaux, les Chutes pour descendre et les Funnels pour entrer dans
-            une machine ou en sortir.
-          </p>
-        </article>
-        <article>
-          <h3>Pour la rotation</h3>
-          <p>
-            Utilise les Shafts pour une ligne droite, les Cogwheels pour décaler un axe et les Gearboxes pour répartir
-            un même mouvement dans plusieurs directions.
-          </p>
-        </article>
-        <article>
-          <h3>Construis de gauche à droite</h3>
-          <p>
-            Ne connecte un nouveau module qu’après son essai manuel. Une panne reste alors limitée à la dernière section
-            ajoutée.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="cff-step" id="cff-sorting" data-phase="Assemblage">
-      <div class="cff-title">
-        <span>09</span>
-        <div>
-          <p>Séparer les sorties</p>
-          <h2>Envoyer chaque objet au bon endroit</h2>
-        </div>
-      </div>
-      <div class="cff-sort-flow">
-        <article><b>Sortie du lavage</b><span>Flint et Iron Nuggets sur le même Belt</span></article>
-        <i>↙</i><i>↘</i>
-        <article class="iron"><b>Funnel : Iron Nugget</b><span>vers la Basin</span></article>
-        <article class="flint"><b>Funnel : Flint</b><span>vers son coffre</span></article>
-      </div>
-      <ol class="cff-number-list">
-        <li>Place un Andesite Funnel entre le Belt et l’entrée de la Basin.</li>
-        <li>Glisse un Iron Nugget dans sa case de filtre.</li>
-        <li>Place un deuxième Funnel sur le même Belt, dirigé vers le coffre à Flint.</li>
-        <li>Glisse un Flint dans son filtre.</li>
-        <li>Ajoute un coffre de débordement en bout de Belt : aucun objet ne doit rester bloqué au sol.</li>
-      </ol>
-      <p class="cff-note">
-        <strong>Orientation :</strong> la flèche du Funnel indique le sens de déplacement. Utilise la Wrench si le
-        Funnel pousse dans la mauvaise direction.
-      </p>
-    </section>
-
-    <section class="cff-step" id="cff-stress" data-phase="Comprendre Create">
-      <div class="cff-title">
-        <span>10</span>
-        <div>
-          <p>Vitesse et capacité</p>
-          <h2>Mesurer la vitesse et la charge du réseau</h2>
-        </div>
-      </div>
-      <div class="cff-two-columns">
-        <article class="cff-card">
-          <h3>RPM : la vitesse</h3>
-          <p>
-            Plus un axe tourne vite, plus les machines terminent rapidement leur travail. Changer le rapport entre un
-            grand et un petit Cogwheel peut modifier cette vitesse.
-          </p>
-        </article>
-        <article class="cff-card">
-          <h3>SU : la charge supportée</h3>
-          <p>
-            Chaque machine consomme une partie de la capacité. Si la demande dépasse la capacité disponible, tout le
-            réseau devient <strong>Overstressed</strong> et s’arrête.
-          </p>
-        </article>
-      </div>
-      <div class="cff-stress-table" role="table" aria-label="Bilan de contrainte du prototype">
-        <div role="row"><b role="cell">Water Wheel</b><span role="cell">+ 256 SU disponibles</span></div>
-        <div role="row"><b role="cell">Mechanical Drill</b><span role="cell">− 32 SU</span></div>
-        <div role="row"><b role="cell">Millstone</b><span role="cell">− 32 SU</span></div>
-        <div role="row"><b role="cell">Encased Fan</b><span role="cell">− 16 SU</span></div>
-        <div role="row"><b role="cell">Mechanical Press</b><span role="cell">− 64 SU</span></div>
-        <div class="total" role="row">
-          <b role="cell">Prototype complet</b><span role="cell">144 / 256 SU · marge de 112 SU</span>
-        </div>
-      </div>
-      <p class="cff-warning">
-        <strong>N’accélère pas encore le réseau.</strong> Une augmentation de RPM augmente aussi la consommation.
-        Termine d’abord une usine stable à 8 RPM. Une usine lente qui marche reste plus utile qu’un monstre très rapide
-        qui s’éteint toutes les six secondes.
-      </p>
-    </section>
-
-    <section class="cff-step" id="cff-troubleshooting" data-phase="Finalisation">
-      <div class="cff-title">
-        <span>11</span>
-        <div>
-          <p>Diagnostic</p>
-          <h2>Réparer l’usine par symptômes</h2>
-        </div>
-      </div>
-      <div class="cff-troubleshooting" role="table" aria-label="Dépannage de la première usine Create">
-        <article role="row">
-          <b role="cell">Rien ne tourne</b
-          ><span role="cell">Vérifie le courant de la Water Wheel puis le premier Shaft.</span>
-        </article>
-        <article role="row">
-          <b role="cell">Tout s’arrête d’un coup</b
-          ><span role="cell">Le réseau est probablement Overstressed. Lis sa capacité avec les Goggles.</span>
-        </article>
-        <article role="row">
-          <b role="cell">Le Drill ne touche pas la pierre</b
-          ><span role="cell">Sa pointe doit faire face au bloc de Cobblestone régénéré.</span>
-        </article>
-        <article role="row">
-          <b role="cell">La Millstone ne reçoit rien</b
-          ><span role="cell">L’entrée des objets se trouve sur le dessus.</span>
-        </article>
-        <article role="row">
-          <b role="cell">La Gravel reste dans la Millstone</b
-          ><span role="cell">Ajoute un Funnel latéral ou un Hopper sous la machine.</span>
-        </article>
-        <article role="row">
-          <b role="cell">La Gravel ne se lave pas</b
-          ><span role="cell">Le souffle doit traverser l’eau avant d’atteindre les objets.</span>
-        </article>
-        <article role="row">
-          <b role="cell">La Press attend</b
-          ><span role="cell">La Basin doit contenir neuf Iron Nuggets et la Press doit être alimentée.</span>
-        </article>
-        <article role="row">
-          <b role="cell">Les sorties se mélangent</b
-          ><span role="cell">Contrôle le filtre et le sens de chaque Andesite Funnel.</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="cff-step" id="cff-upgrades" data-phase="Finalisation">
-      <div class="cff-title">
-        <span>12</span>
-        <div>
-          <p>Après le premier lingot</p>
-          <h2>Améliorer sans reconstruire toute l’usine</h2>
-        </div>
-      </div>
-      <div class="cff-upgrades">
-        <article>
-          <h3>Produire des Iron Sheets</h3>
-          <p>
-            Dérive une partie des Iron Ingots vers une seconde Mechanical Press posée au-dessus d’un Belt ou d’un Depot.
-          </p>
-        </article>
-        <article>
-          <h3>Mesurer le réseau</h3>
-          <p>Ajoute un Speedometer et un Stressometer avant de modifier les rapports de Cogwheels.</p>
-        </article>
-        <article>
-          <h3>Arrêt d’urgence</h3>
-          <p>Place un Clutch sur le Shaft principal pour arrêter l’usine avec un signal Redstone.</p>
-        </article>
-        <article>
-          <h3>Gagner de la place</h3>
-          <p>
-            Le générateur mécanique de Create Cobblestone peut remplacer le couple eau–lave lorsque tu maîtrises déjà la
-            chaîne.
-          </p>
-        </article>
-      </div>
-      <div class="cff-finish">
         <strong>Usine terminée</strong
         ><span
-          >Tu sais désormais produire de la rotation, connecter plusieurs machines, transformer une ressource et
-          distribuer ses sorties. Tous les futurs projets Create réutilisent ces mêmes principes.</span
+          >La foreuse alimente la meule, le plateau lave le gravier et les deux coffres se remplissent de silex et de
+          lingots tant que la zone est chargée et qu’il reste de la place dans les coffres.</span
         >
+      </p>
+    </section>
+
+    <section class="cff-step" id="cff-troubleshooting" data-phase="Dépannage">
+      <div class="cff-title">
+        <span>08</span>
+        <div><h2>Repérer l’endroit où la production s’arrête</h2></div>
+      </div>
+      <div class="cff-troubleshooting">
+        <article>
+          <b>Tout s’est arrêté en branchant une machine.</b
+          ><span
+            >Débranche le dernier axe. Si le reste repart et que les lunettes d’ingénieur indiquent « Overstressed », la
+            roue est surchargée. À 8 RPM, ces quatre machines demandent ensemble 144 SU et la petite roue en fournit
+            256. Garde les transmissions à la vitesse de la roue ou ajoute une deuxième roue entraînée dans le même
+            sens.</span
+          >
+        </article>
+        <article>
+          <b>La pierre se forme, mais la meule reste vide.</b
+          ><span
+            >Regarde la pointe du Drill puis le bec du Hopper sous la pierre. Mets une Cobblestone dans ce Hopper. Si
+            elle descend, c’est le forage qu’il faut vérifier.</span
+          >
+        </article>
+        <article>
+          <b>Le gravier arrive intact dans le coffre.</b
+          ><span
+            >Vérifie le filtre juste sous le Depot. Sa liste doit autoriser uniquement le silex et les pépites. Si le
+            gravier reste sur le plateau sans particules, vérifie le sens du souffle et la hauteur du ventilateur.</span
+          >
+        </article>
+        <article>
+          <b>La presse tourne, mais le piston reste en haut.</b
+          ><span
+            >Compte les pépites dans le Basin et vérifie la case d’air au-dessus. Si les pépites sortent aussitôt, règle
+            la chute du bas sur le lingot.</span
+          >
+        </article>
       </div>
       <div class="cff-next-step">
         <div>
-          <b>Approfondis maintenant la circulation des objets</b
-          ><span>Le parcours suivant détaille les Belts, les Funnels, les filtres et les stockages tampons.</span>
+          <b>Transporter des objets plus loin</b
+          ><span
+            >Pour éloigner les machines ou ajouter une autre ligne, passe aux tapis roulants et aux entonnoirs de
+            Create.</span
+          >
         </div>
-        <button type="button" data-open-tab="cff-logistics-tab">Ouvrir « Transporter et trier »</button>
+        <button type="button" data-open-tab="cff-logistics-tab">Transporter et trier</button>
       </div>
     </section>
   </article>

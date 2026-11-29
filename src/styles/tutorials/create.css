@@ -886,6 +886,34 @@
   padding: 4px 0;
 }
 
+.cff-block-plan {
+  margin: 16px 0;
+  color: var(--cff-ink);
+}
+
+.cff-block-plan figcaption {
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.cff-block-plan table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.cff-block-plan td {
+  padding: 8px 3px;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--cff-line);
+  background: var(--cff-blue-pale);
+}
+
+.cff-block-plan tr + tr td {
+  background: #fff;
+}
+
 .cff-machine-explain {
   display: block;
   margin-bottom: 12px;
