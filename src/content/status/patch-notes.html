@@ -4,33 +4,220 @@
       <span class="eyebrow">Historique du modpack</span>
       <h2 id="status-patch-notes-title">Dernier patch-note</h2>
     </div>
-    <span class="status-patch-current-version">Version 3.5</span>
+    <span class="status-patch-current-version">Version 3.6</span>
   </header>
 
   <article class="status-patch-latest">
     <div class="status-patch-latest-head">
       <div>
-        <span class="status-patch-label">Patch Régalade v3.5</span>
-        <h3>Nouvelles commandes du talkie-walkie</h3>
+        <span class="status-patch-label">Patch Régalade v3.6</span>
+        <h3>RadiHotage · Deux fréquences au talkie, la radio dans le Nether et tes propres vinyles</h3>
       </div>
       <span class="status-patch-date">Dernière version</span>
     </div>
+    <p>
+      Tu peux garder ton talkie sur la fréquence de ton équipe et entendre aussi les appels de la ligne générale. Tu
+      peux repérer les zones couvertes sur la carte et prolonger une station de l’autre côté d’un portail. Le graveur
+      permet aussi d’emporter ta musique dans un sac à dos. Pour passer de la 3.5 à la 3.6, remplace RadiHotage et le
+      vérificateur de version Régalade dans ton profil.
+    </p>
+    <a class="button" href="#installation/patchs/3.6">Télécharger le patch joueur 3.6</a>
+
+    <h4>Talkies-walkies · Ligne générale et mains libres</h4>
     <ul class="status-patch-list">
       <li>
-        En main principale ou secondaire, maintiens le <strong>clic droit</strong> pour parler et relâche-le pour couper
-        l’émission. <strong>Maj + clic droit</strong> ouvre les réglages de fréquence et de volume.
+        <strong>Deux fréquences en écoute.</strong> La case « Écouter aussi la ligne générale », accessible avec
+        <strong>Maj + clic droit</strong>, est cochée par défaut. Si ton équipe choisit <strong>13.1</strong>, tu
+        entends ses appels et ceux de la générale <strong>10.1</strong>. Quand tu parles, ta voix part sur 13.1. Pour
+        répondre sur la générale, règle ton talkie sur 10.1. Sur cette fréquence, chaque appel se joue une seule fois.
       </li>
       <li>
-        Le clic gauche sert à frapper ou à miner. Avec le talkie en main secondaire, l’objet en main principale garde la
-        priorité lors des interactions. Après une interaction, relâche le clic droit puis appuie de nouveau en visant le
-        vide pour parler.
+        <strong>Le témoin G</strong> accompagne la flèche quand tu émets ou reçois sur la générale. Tu peux couper cette
+        écoute dans le menu du talkie ou lui attribuer un raccourci dans les contrôles Minecraft. En sourdine, un appel
+        sur la générale allume le G seul, sans voix ni bip. Chaque talkie mémorise ce choix.
       </li>
-      <li>Survole le talkie dans l’inventaire et maintiens <strong>Maj</strong> pour afficher ses commandes.</li>
+      <li>
+        <strong>Une case Curios dédiée</strong> permet de garder le talkie à l’écoute en tenant un outil. La barre
+        rapide fonctionne aussi. Si tu le portais au cou ou à la ceinture en 3.5, récupère-le dans ton inventaire à la
+        première connexion, ou à tes pieds si celui-ci est plein. Il conserve sa fréquence et son volume.
+      </li>
+      <li>
+        <strong>Émission mains libres.</strong> Si le serveur active cette option, attribue une « Touche pour parler »
+        dans les réglages du talkie ou de Minecraft. Maintiens-la pour émettre depuis la case Curios ou la barre rapide,
+        puis relâche-la pour écouter. Le mode est désactivé par défaut. En main, le clic droit habituel reste
+        disponible.
+      </li>
+      <li>
+        <strong>Volume et portée.</strong> Un talkie neuf démarre à 100 % sur 10.1 par défaut. Les anciens gardent leurs
+        réglages. La voix reçue grésille progressivement dans les 10 derniers pour cent de portée, jusqu’à 50 % de
+        grésillement en bordure. Sur un trajet relayé, l’émetteur comme le destinataire peuvent se trouver en limite de
+        couverture. Entre deux appels, le talkie reste silencieux.
+      </li>
+      <li>
+        Si Simple Voice Chat empêche l’émission, le talkie affiche <strong>« Vocal indisponible »</strong> et en indique
+        la raison au-dessus de la barre rapide. Tu peux ainsi repérer un micro en sourdine avant de vérifier tes relais.
+      </li>
+    </ul>
+
+    <h4>Couverture · Carte FTB Chunks et détecteur de signal</h4>
+    <ul class="status-patch-list">
+      <li>
+        Sur la grande carte FTB Chunks, le bouton RadiHotage se trouve à gauche. <strong>Clic gauche</strong> pour
+        afficher ou masquer la couverture, <strong>clic droit</strong> pour alterner entre radio et talkies. Le
+        turquoise indique un signal fort, l’orange une bordure faible. La carte se met à jour pendant qu’elle est
+        ouverte, par exemple lorsqu’un joueur termine un relais ou démonte son module talkie.
+      </li>
+      <li>
+        Le détecteur adopte un boîtier bleu pétrole et un écran élargi. En maintenant le clic droit, tu lis séparément
+        <strong>RAD</strong> pour la radio et <strong>TK</strong> pour les talkies. Deux barres vertes indiquent un bon
+        signal, une barre orange un signal faible et un tiret gris un service absent. Un relais talkie isolé peut ainsi
+        allumer TK seul. Les flèches et la distance suivent le pylône captable le plus proche, dont les services sont
+        encadrés à l’écran.
+      </li>
+    </ul>
+
+    <h4>Nether · Parler à travers un portail et construire un réseau</h4>
+    <ul class="status-patch-list">
+      <li>
+        <strong>Sans pylône</strong>, deux joueurs sur la même fréquence peuvent se parler à travers une paire de
+        portails. Par défaut, chacun doit être à 10 blocs horizontaux ou moins de son côté. Cette distance se règle
+        indépendamment de la portée habituelle des talkies. Une fois relié, le passage laisse les voix circuler dans les
+        deux sens.
+      </li>
+      <li>
+        <strong>Pour étendre une station</strong>, place le portail de surface dans sa couverture. Côté Nether, installe
+        la première base à 10 blocs ou moins du portail, puis empile au moins huit mâts du Nether, l’embase isolée et un
+        brin. Les quatre pièces ont leur recette dans JEI. D’autres pylônes du Nether prolongent ensuite la chaîne. Pour
+        y faire passer les voix, équipe chaque tour du trajet d’un module talkie.
+      </li>
+      <li>
+        Par défaut, les stations de surface diffusent jusque dans le Nether. Le serveur peut aussi permettre au réseau
+        de ressortir en surface par une autre paire de portails. Une boucle conserve une seule entrée par programme de
+        la station. Si un chemin coupe, un autre peut prendre le relais. Si la station d’origine coupe, sa diffusion
+        s’arrête partout.
+      </li>
+    </ul>
+
+    <h4>Vinyles · Graver un morceau et l’écouter en chemin</h4>
+    <ul class="status-patch-list">
+      <li>
+        Pose le <strong>graveur de vinyles</strong>, insère un vinyle vierge, donne-lui un titre et colle le lien public
+        d’un MP3 ou d’un morceau SoundCloud disponible en lecture intégrale et compatible. Clique sur « Graver » pour
+        récupérer le disque. Le lien doit rester accessible aux auditeurs. Si le graveur ne peut pas lire le morceau ou
+        déterminer sa durée, ton vinyle reste vierge.
+      </li>
+      <li>
+        Combine un vinyle avec l’une des <strong>16 teintures</strong> pour colorer son étiquette centrale. Tu peux
+        choisir la couleur avant la gravure ou recolorer le disque ensuite en gardant son titre et son morceau.
+      </li>
+      <li>
+        Le disque se lit dans un <strong>jukebox vanilla</strong> et dans les améliorations jukebox simple ou avancée de
+        <strong>Sophisticated Backpacks</strong>. En marchant, le son te suit. Le curseur du sac règle le volume pour
+        toi et les joueurs alentour. À 0 %, le morceau continue en silence. Chaque sac garde son volume pour le disque
+        suivant.
+      </li>
+    </ul>
+
+    <h4>Stations, pylônes et fabrication</h4>
+    <ul class="status-patch-list">
+      <li>
+        Le desk peut afficher <strong>« Pylône connecté »</strong> et signaler en même temps que la diffusion est
+        inactive faute de module musical. Pose le module sur le pylône d’origine pour diffuser le catalogue.
+      </li>
+      <li>
+        Si une URL est déjà enregistrée, le desk retrouve son nom sur toutes les pages du catalogue local, lors d’une
+        recherche, d’un ajout par lien ou d’une modification. Deux stations peuvent toujours proposer la même URL. Le
+        propriétaire peut aussi consulter les pseudos de ses cogestionnaires, même hors ligne.
+      </li>
+      <li>
+        Chaque pylône accepte un module talkie et chaque origine un module musical. Si tu essaies de poser deux fois le
+        même type, un message te prévient et l’objet reste dans ta main.
+      </li>
+      <li>
+        Le poste radio se fabrique avec toutes les essences de planches, y compris en les mélangeant. Quinze recettes
+        supplémentaires se débloquent dans le livre de recettes en récupérant leurs ingrédients. Les 23 objets du mod
+        ont de nouvelles icônes pour les reconnaître dans l’inventaire et dans JEI.
+      </li>
+      <li>
+        Les anciennes pièces d’antenne sont converties au chargement. JEI affiche une recette par embase et par brin. Si
+        une ancienne pointe monobloc est coincée sous un plafond sans mâts en trop, dégage deux cases au-dessus, puis
+        repose l’embase et le brin.
+      </li>
+    </ul>
+
+    <h4>Son · Postes fixes, annonces redstone et jukebox</h4>
+    <ul class="status-patch-list">
+      <li>
+        La musique d’un poste fixe reste claire jusqu’en bordure du réseau. Hors couverture, le poste conserve son bruit
+        blanc. Le son étouffé qui persistait après une longue absence avec Sound Physics Remastered a aussi été corrigé,
+        notamment sur FIP Reggae.
+      </li>
+      <li>
+        En cas de panne du flux, le poste affiche <strong>« Reconnexion… »</strong> et garde la station sélectionnée.
+        Après 15 secondes, il signale que le flux est indisponible et continue ses essais automatiquement.
+      </li>
+      <li>
+        Si tu entres à portée d’une <strong>annonce redstone</strong> en pleine lecture, ou si tu sors puis reviens, tu
+        entends le même passage que les joueurs restés sur place. Une fois le fichier terminé, le haut-parleur attend
+        une nouvelle impulsion.
+      </li>
+      <li>
+        Les vinyles gravés, y compris ceux des sacs, partagent la limite de sources audio du client avec les postes et
+        les enceintes (12 par défaut). Un vinyle qui redevient audible reprend au passage en cours. Une annonce à 0 %
+        laisse sa place aux sons que tu peux entendre.
+      </li>
+      <li>
+        Si l’admin réduit la portée sonore maximale, les postes et enceintes d’ambiance restent réglables. Ils
+        respectent le nouveau plafond et retrouvent la portée choisie si le plafond remonte suffisamment.
+      </li>
+    </ul>
+
+    <h4>Réglages à disposition du serveur</h4>
+    <ul class="status-patch-list">
+      <li>
+        <strong>Talkies.</strong> L’admin peut régler séparément la liaison directe (30 blocs par défaut) et la distance
+        à laquelle un passant entend le talkie du destinataire (6 blocs). Il peut aussi choisir la fréquence et le
+        volume d’un appareil neuf, la fréquence générale, le mode mains libres, l’intensité du filtre vocal, le volume
+        des bips, la largeur de la zone faible et le grésillement maximal.
+      </li>
+      <li>
+        <strong>Infrastructure.</strong> Le rayon de recherche du desk (10 blocs par défaut), la distance de liaison
+        entre tours, le nombre de modules par pylône, les hauteurs minimales de mât et l’exigence de ciel dégagé dans
+        l’Overworld sont réglables. Le serveur peut masquer les couvertures sur la carte, autoriser séparément le direct
+        et le réseau via les portails, et régler leurs rayons et le sens de propagation.
+      </li>
+      <li>
+        <strong>Appareils audio.</strong> Le poste, l’enceinte d’ambiance et le haut-parleur d’annonce ont chacun leur
+        plafond de volume. Pour les annonces, l’admin peut choisir le volume de départ, la portée initiale, la portée
+        maximale et la durée limite par impulsion (40 secondes par défaut). Le volume de départ du jukebox des sacs est
+        aussi réglable.
+      </li>
     </ul>
   </article>
 
   <div class="status-patch-history">
     <h3>Versions précédentes</h3>
+
+    <details class="status-patch-entry">
+      <summary>
+        <span class="status-patch-version">v3.5</span>
+        <span>Nouvelles commandes du talkie-walkie</span>
+      </summary>
+      <div class="status-patch-body">
+        <ul class="status-patch-list">
+          <li>
+            En main principale ou secondaire, maintiens le <strong>clic droit</strong> pour parler et relâche-le pour
+            couper l’émission. <strong>Maj + clic droit</strong> ouvre les réglages de fréquence et de volume.
+          </li>
+          <li>
+            Le clic gauche sert à frapper ou à miner. Avec le talkie en main secondaire, l’objet en main principale
+            garde la priorité lors des interactions. Après une interaction, relâche le clic droit puis appuie de nouveau
+            en visant le vide pour parler.
+          </li>
+          <li>Survole le talkie dans l’inventaire et maintiens <strong>Maj</strong> pour afficher ses commandes.</li>
+        </ul>
+      </div>
+    </details>
 
     <details class="status-patch-entry">
       <summary>
