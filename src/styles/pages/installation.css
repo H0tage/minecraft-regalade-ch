@@ -376,6 +376,107 @@
   max-width: 980px;
 }
 
+.patch-workspace {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: clamp(20px, 3vw, 40px);
+}
+
+.patch-workspace .tutorial-library {
+  order: 0;
+}
+
+.patch-reader {
+  min-width: 0;
+  padding-bottom: 40px;
+  overflow-wrap: anywhere;
+}
+
+.patch-reader h2 {
+  margin: 6px 0 12px;
+  font-size: clamp(1.6rem, 3vw, 2.35rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+.patch-reader p {
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.patch-release {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--cyan-pale);
+}
+
+.patch-release img {
+  width: clamp(56px, 10vw, 96px);
+  height: auto;
+}
+
+.patch-release p,
+.patch-steps p {
+  margin: 0;
+}
+
+.patch-size {
+  margin-left: 0.6em;
+  font-size: 0.75em;
+}
+
+.patch-steps {
+  padding-left: 2.1rem;
+}
+
+.patch-steps li {
+  padding: 16px 0 20px 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+.patch-steps li::marker {
+  color: #147fa9;
+  font-weight: 850;
+}
+
+.patch-steps h3 {
+  margin: 0 0 8px;
+}
+
+.patch-steps img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-top: 12px;
+  border-radius: 5px;
+}
+
+.patch-rollback summary {
+  cursor: pointer;
+  font-weight: 750;
+}
+
+@media (width <= 680px) {
+  .patch-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .patch-workspace .tutorial-library {
+    padding: 0 0 12px;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .patch-release {
+    gap: 12px;
+    padding: 14px;
+  }
+}
+
 .installation-page-content > .tutorial-panel {
   animation: in 0.24s ease;
 }

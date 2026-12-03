@@ -25,7 +25,11 @@
   function applyTabHash() {
     const [page, tutorialSlug, nestedSlug] = location.hash.slice(1).split('/');
     if (page === 'installation') {
-      groups.get(`installation-${tutorialSlug}-tab`)?.select(true, false, false);
+      const tab = document.getElementById(`installation-${tutorialSlug}-tab`);
+      if (tab) {
+        groups.get(tab.id)?.select(true, false, false);
+        selectNestedSlug(tab, nestedSlug);
+      }
       return;
     }
     if (page !== 'tutoriels') return;
@@ -38,11 +42,15 @@
     if (!tutorialTab || !tutorialTabList?.contains(tutorialTab)) return;
     groups.get(tutorialTab.id)?.select(true, false, false);
 
+    selectNestedSlug(tutorialTab, nestedSlug);
+  }
+
+  function selectNestedSlug(parentTab, nestedSlug) {
     if (!nestedSlug) return;
-    const tutorialPanel = document.getElementById(tutorialTab.getAttribute('aria-controls'));
-    const nestedTab = [
-      ...(tutorialPanel?.querySelectorAll('[role="tablist"][data-tab-storage] > [role="tab"]') || []),
-    ].find((tab) => nestedTabSlug(tab) === nestedSlug);
+    const panel = document.getElementById(parentTab.getAttribute('aria-controls'));
+    const nestedTab = [...(panel?.querySelectorAll('[role="tablist"][data-tab-storage] > [role="tab"]') || [])].find(
+      (tab) => nestedTabSlug(tab) === nestedSlug,
+    );
     if (nestedTab) groups.get(nestedTab.id)?.select(true, false, false);
   }
 
@@ -52,6 +60,9 @@
 
     const panels = tabs.map((tab) => document.getElementById(tab.getAttribute('aria-controls'))).filter(Boolean);
     const storageKey = tabList.dataset.tabStorage;
+    const vertical = tabList.getAttribute('aria-orientation') === 'vertical';
+    const previousKey = vertical ? 'ArrowUp' : 'ArrowLeft';
+    const nextKey = vertical ? 'ArrowDown' : 'ArrowRight';
 
     function select(selectedTab, remember = true, scrollToStart = false, syncHash = remember) {
       tabs.forEach((tab) => {
@@ -76,7 +87,10 @@
       }
       if (syncHash) {
         if (tabList.closest('#installation')) {
-          history.replaceState(null, '', `#installation/${nestedTabSlug(selectedTab)}`);
+          const parentPanel = tabList.closest('[role="tabpanel"]');
+          const parentTab = parentPanel && document.getElementById(parentPanel.getAttribute('aria-labelledby'));
+          const path = ['installation', ...(parentTab ? [nestedTabSlug(parentTab)] : []), nestedTabSlug(selectedTab)];
+          history.replaceState(null, '', `#${path.join('/')}`);
         } else {
           syncTutorialHash();
         }
@@ -94,14 +108,14 @@
     tabs.forEach((tab, index) => {
       tab.addEventListener('click', () => select(tab, true, true));
       tab.addEventListener('keydown', (event) => {
-        if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+        if (![previousKey, nextKey, 'Home', 'End'].includes(event.key)) return;
         event.preventDefault();
         const nextIndex =
           event.key === 'Home'
             ? 0
             : event.key === 'End'
               ? tabs.length - 1
-              : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+              : (index + (event.key === nextKey ? 1 : -1) + tabs.length) % tabs.length;
         tabs[nextIndex].focus();
         select(tabs[nextIndex], true, true);
       });
@@ -133,6 +147,7 @@
       const group = groups.get(button.dataset.openTab);
       if (!group) return;
       group.select();
+      if (button.closest('[hidden]')) document.getElementById(button.dataset.openTab)?.focus({ preventScroll: true });
     });
   });
 

@@ -1,0 +1,62 @@
+<div class="patch-workspace">
+  <aside class="tutorial-library" aria-label="Choisir un patch ou le tutoriel">
+    <div class="tutorial-library-sticky">
+      <div
+        class="tutorial-tabs"
+        role="tablist"
+        aria-label="Patchs et tutoriel"
+        aria-orientation="vertical"
+        data-tab-storage="regalade.installation.patchs"
+      >
+        <p class="tutorial-library-group" role="presentation">Patchs disponibles</p>
+        <button
+          class="tutorial-tab active"
+          id="patch-3.6-tab"
+          type="button"
+          role="tab"
+          aria-selected="true"
+          aria-controls="patch-3.6"
+        >
+          Patch 3.6 · RadiHotage
+        </button>
+        <p class="tutorial-library-group" role="presentation">Installation</p>
+        <button
+          class="tutorial-tab"
+          id="patch-guide-tab"
+          type="button"
+          role="tab"
+          aria-selected="false"
+          aria-controls="patch-guide"
+          tabindex="-1"
+        >
+          Comment appliquer le patch
+        </button>
+      </div>
+    </div>
+  </aside>
+  <div class="patch-reader">
+    <section id="patch-3.6" role="tabpanel" aria-labelledby="patch-3.6-tab">
+      <div class="patch-release">
+        <img src="assets/patchs/talkie.png" alt="" width="96" height="96" />
+        <div>
+          <span class="eyebrow">Patch 3.6 · Modpack Régalade</span>
+          <h2>RadiHotage et les talkies</h2>
+          <p>Mise à jour du profil Régalade de la version 3.5 à la version 3.6.</p>
+        </div>
+      </div>
+      <p>
+        Le pack contient RadiHotage, le vérificateur de version 3.6 et le guide illustré. Applique-le quand le serveur
+        que tu veux rejoindre est en 3.6. Tes réglages personnels sont conservés.
+      </p>
+      <div class="install-actions">
+        <a class="button primary" href="assets/downloads/Regalade-Patch-3.6-Joueurs.zip" download
+          >Télécharger le pack joueur <span class="patch-size">ZIP · 37 Mo</span></a
+        >
+        <button class="button ghost" type="button" data-open-tab="patch-guide-tab">Voir le tutoriel illustré</button>
+      </div>
+    </section>
+    <section id="patch-guide" role="tabpanel" aria-labelledby="patch-guide-tab" tabindex="0" hidden>
+      <!-- @include patchs/tutoriel.html -->
+    </section>
+  </div>
+</div>

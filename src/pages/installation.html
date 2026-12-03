@@ -17,6 +17,16 @@
       Guide d’installation
     </button>
     <button
+      id="installation-patchs-tab"
+      type="button"
+      role="tab"
+      aria-selected="false"
+      aria-controls="installation-patchs"
+      tabindex="-1"
+    >
+      Patchs
+    </button>
+    <button
       id="installation-connection-tab"
       type="button"
       role="tab"
@@ -40,6 +50,15 @@
   <div class="installation-page-content">
     <section class="installation-panel" id="tutorial-install" role="tabpanel" aria-labelledby="installation-guide-tab">
       <!-- @include ../content/installation/guide.html -->
+    </section>
+    <section
+      class="installation-panel"
+      id="installation-patchs"
+      role="tabpanel"
+      aria-labelledby="installation-patchs-tab"
+      hidden
+    >
+      <!-- @include ../content/installation/patchs.html -->
     </section>
     <section
       class="installation-panel"

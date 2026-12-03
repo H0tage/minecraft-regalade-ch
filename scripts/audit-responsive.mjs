@@ -190,6 +190,18 @@ for (const width of widths) {
   await page.goto(`${baseUrl}?qa=${Date.now()}#installation`, { waitUntil: 'networkidle' });
   await auditTabList(page, '#installation > [data-tab-storage]', `Installation à ${width}px`);
 
+  await page.goto(`${baseUrl}#installation/patchs/3.6`, { waitUntil: 'networkidle' });
+  const patchTab = page.getByRole('tab', { name: 'Patch 3.6 · RadiHotage', exact: true });
+  if ((await patchTab.getAttribute('aria-selected')) !== 'true') failures.push('Le lien du patch 3.6 est inactif.');
+  await patchTab.focus();
+  await page.keyboard.press('ArrowDown');
+  if (!(await page.locator('#patch-guide').isVisible()) || new URL(page.url()).hash !== '#installation/patchs/guide') {
+    failures.push(`Le sélecteur de patchs au clavier échoue à ${width}px.`);
+  }
+  await page.reload({ waitUntil: 'networkidle' });
+  if (!(await page.locator('#patch-guide').isVisible()))
+    failures.push('Le tutoriel du patch ne se rouvre pas par lien.');
+
   await page.goto(`${baseUrl}?qa=${Date.now()}#mods`, { waitUntil: 'networkidle' });
   await page.waitForSelector('#mods-grid .mod-link');
   if ((await page.locator('#mods-grid .mod-link').count()) < 100) {

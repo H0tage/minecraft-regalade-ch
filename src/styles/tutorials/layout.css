@@ -100,7 +100,7 @@
   background: #8fa4ad;
 }
 
-#tutoriels .tutorial-library .tutorial-tabs {
+:is(#tutoriels, #installation-patchs) .tutorial-library .tutorial-tabs {
   display: grid;
   gap: 5px;
   overflow: visible;
@@ -121,7 +121,7 @@
   margin-top: 2px;
 }
 
-#tutoriels .tutorial-library .tutorial-tab {
+:is(#tutoriels, #installation-patchs) .tutorial-library .tutorial-tab {
   position: relative;
   width: 100%;
   padding: 10px 10px 10px 14px;
@@ -135,7 +135,7 @@
   line-height: 1.22;
 }
 
-#tutoriels .tutorial-library .tutorial-tab::after {
+:is(#tutoriels, #installation-patchs) .tutorial-library .tutorial-tab::after {
   top: 9px;
   bottom: 9px;
   left: 0;
@@ -145,17 +145,17 @@
   background: transparent;
 }
 
-#tutoriels .tutorial-library .tutorial-tab:hover {
+:is(#tutoriels, #installation-patchs) .tutorial-library .tutorial-tab:hover {
   background: var(--cyan-pale);
   color: var(--ink);
 }
 
-#tutoriels .tutorial-library .tutorial-tab.active {
+:is(#tutoriels, #installation-patchs) .tutorial-library .tutorial-tab.active {
   background: var(--cyan-pale);
   color: var(--ink);
 }
 
-#tutoriels .tutorial-library .tutorial-tab.active::after {
+:is(#tutoriels, #installation-patchs) .tutorial-library .tutorial-tab.active::after {
   background: linear-gradient(180deg, var(--cyan), var(--orange));
 }
 

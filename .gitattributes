@@ -10,3 +10,4 @@ dist/** linguist-generated=true
 *.mjs text eol=lf
 *.json text eol=lf
 *.md text eol=lf
+*.pdf binary
