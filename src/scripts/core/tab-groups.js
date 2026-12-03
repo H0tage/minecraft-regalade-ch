@@ -23,6 +23,9 @@
   }
 
   function applyTabHash() {
+    if (location.hash === '#installation/patchs/guide') {
+      history.replaceState(null, '', '#installation/patchs/3.6');
+    }
     const [page, tutorialSlug, nestedSlug] = location.hash.slice(1).split('/');
     if (page === 'installation') {
       const tab = document.getElementById(`installation-${tutorialSlug}-tab`);

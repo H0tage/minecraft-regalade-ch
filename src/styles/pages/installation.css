@@ -447,17 +447,25 @@
   margin: 0 0 8px;
 }
 
+.patch-step {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(180px, 36%);
+  align-items: center;
+  gap: 18px;
+}
+
 .patch-steps img {
   display: block;
   max-width: 100%;
   height: auto;
-  margin-top: 12px;
   border-radius: 5px;
 }
 
-.patch-rollback summary {
-  cursor: pointer;
-  font-weight: 750;
+@media (width <= 900px) {
+  .patch-step {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
 }
 
 @media (width <= 680px) {
