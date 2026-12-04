@@ -85,8 +85,8 @@ a {
 
 .site-header {
   height: 82px;
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr) auto;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
   gap: 20px;
   position: relative;
@@ -110,33 +110,6 @@ a {
 
 .site-brand span {
   color: var(--orange);
-}
-
-.opening-countdown {
-  display: grid;
-  justify-items: center;
-  min-width: 0;
-  color: var(--muted);
-  font-size: 0.7rem;
-  line-height: 1.25;
-  text-align: center;
-}
-
-.opening-countdown-label {
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-.opening-countdown-time {
-  color: var(--ink);
-  font-size: 1rem;
-  font-weight: 800;
-  font-variant-numeric: tabular-nums;
-}
-
-.opening-countdown-details {
-  white-space: nowrap;
 }
 
 .site-navigation {
@@ -575,18 +548,6 @@ a {
     gap: 8px;
     padding-top: 8px;
     padding-bottom: 8px;
-  }
-
-  .opening-countdown {
-    font-size: 0.62rem;
-  }
-
-  .opening-countdown-time {
-    font-size: 0.88rem;
-  }
-
-  .opening-countdown-details {
-    white-space: normal;
   }
 
   .site-menu {
