@@ -19,7 +19,8 @@
       Les talkies peuvent rester sur la fréquence d’une équipe tout en recevant les appels de la ligne générale. La
       carte affiche la couverture des pylônes, y compris celle des réseaux prolongés dans le Nether. Les vinyles gravés
       en jeu s’écoutent aussi depuis un sac à dos. Passer de la 3.5 à la 3.6 demande de remplacer RadiHotage et le
-      vérificateur de version Régalade dans le profil de jeu.
+      vérificateur de version Régalade dans le profil de jeu. Si le premier patch 3.6 est déjà installé, seul le JAR
+      RadiHotage est à remplacer pour entendre le nouveau timbre du talkie.
     </p>
     <a class="button" href="#installation/patchs/3.6">Télécharger le patch joueur 3.6</a>
 
@@ -52,7 +53,8 @@
         <strong>Volume et portée.</strong> Un talkie neuf démarre à 100 % sur 10.1 par défaut. Les anciens gardent leurs
         réglages. La voix reçue grésille progressivement dans les 10 derniers pour cent de portée, jusqu’à 50 % de
         grésillement en bordure. Sur un trajet relayé, l’émetteur comme le destinataire peuvent se trouver en limite de
-        couverture. Entre deux appels, le talkie reste silencieux.
+        couverture. Le filtre vocal donne un timbre radio plus marqué aux voix reçues. Entre deux appels, le talkie
+        reste silencieux.
       </li>
       <li>
         Si Simple Voice Chat empêche l’émission, le talkie affiche <strong>« Vocal indisponible »</strong> et en indique
@@ -180,7 +182,11 @@
         <strong>Talkies.</strong> L’admin peut régler séparément la liaison directe (30 blocs par défaut) et la distance
         à laquelle un passant entend le talkie du destinataire (6 blocs). Il peut aussi choisir la fréquence et le
         volume d’un appareil neuf, la fréquence générale, le mode mains libres, l’intensité du filtre vocal, le volume
-        des bips, la largeur de la zone faible et le grésillement maximal.
+        des bips, la largeur de la zone faible et le grésillement maximal. Dans la section <code>[walkie]</code> de
+        <code>radihotage-server.toml</code>, <code>voiceFilterPercent</code> dose le timbre des voix reçues. À 0, la
+        voix reste naturelle. À 50, elle retrouve le filtre maximal du premier patch 3.6. À 100, la valeur par défaut,
+        les médiums ressortent davantage et les voix fortes saturent légèrement, comme sur un petit haut-parleur de
+        talkie.
       </li>
       <li>
         <strong>Infrastructure.</strong> Le rayon de recherche du desk (10 blocs par défaut), la distance de liaison
