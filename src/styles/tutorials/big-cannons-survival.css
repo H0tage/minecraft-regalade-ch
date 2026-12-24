@@ -1059,6 +1059,287 @@
   }
 }
 
+/* Atelier d’acier et comparaison des affûts. */
+#tutorial-big-cannons .cbc-survival a {
+  color: #095d80;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+#cbc-acier-panel .cbc-checkpoint b {
+  display: block;
+  flex-shrink: 0;
+}
+
+.cbc-cut {
+  --middle: #f3ab55;
+  --inner: #45bcb3;
+  --outer: #49657a;
+  --edge: #2d4658;
+  min-inline-size: 0;
+  margin: 18px 0;
+  padding: 14px;
+  border: 1px solid var(--cbc-line);
+  border-radius: 12px;
+  background: var(--cbc-paper);
+}
+
+.cbc-cut legend {
+  padding: 0 6px;
+  font-weight: 800;
+  color: #36505d;
+}
+
+.cbc-cut-controls,
+.cbc-cut-body,
+.cbc-rail,
+.cbc-heights,
+.cbc-passes {
+  display: grid;
+  gap: 5px;
+}
+
+.cbc-cut-controls,
+.cbc-rail {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.cbc-cut-controls label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 4px;
+  border: 1px solid var(--cbc-line);
+  border-radius: 8px;
+  color: #354e5a;
+  background: white;
+  font-size: 0.86rem;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.cbc-cut-controls input {
+  margin: 0;
+  accent-color: #ed772b;
+}
+
+.cbc-cut-controls label:hover {
+  border-color: var(--outer);
+}
+
+.cbc-cut-controls label:has(:checked) {
+  color: white;
+  background: var(--cbc-ink);
+}
+
+.cbc-cut-controls label:focus-within {
+  outline: 3px solid var(--cbc-cyan);
+  outline-offset: 1px;
+}
+
+.cbc-cut-body {
+  grid-template-columns: 38% 1fr;
+  gap: 20px;
+  align-items: center;
+  margin: 20px 0 4px;
+}
+
+.cbc-cut-face,
+.cbc-cut-face span {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 1;
+  border: 1px solid var(--edge);
+  place-items: center;
+}
+
+.cbc-cut-face {
+  width: min(100%, 196px);
+  margin: auto;
+  padding: min(10%, 18px);
+  background: var(--outer);
+}
+
+.cbc-cut-middle,
+.cbc-cut-inner {
+  padding: 12%;
+  background: var(--middle);
+}
+
+.cbc-cut-inner {
+  padding: 16%;
+  background: var(--inner);
+}
+
+.cbc-cut-inner span {
+  background: white;
+  color: var(--edge);
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.cbc-cut-key {
+  display: grid;
+  gap: 4px;
+  font-size: 0.89rem;
+}
+
+.cbc-cut-key span::before {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 8px;
+  border: 1px solid var(--edge);
+  background: var(--outer);
+  content: '';
+}
+
+.cbc-cut-key span:nth-child(2)::before {
+  background: var(--middle);
+}
+
+.cbc-cut-key span:last-child::before {
+  background: var(--inner);
+}
+
+.cbc-cut:has([value='medium']:checked) .cbc-cut-middle,
+.cbc-cut:has(:is([value='medium'], [value='small']):checked) .cbc-cut-inner,
+.cbc-cut:has([value='medium']:checked) .cbc-cut-key span:nth-child(2)::before,
+.cbc-cut:has(:is([value='medium'], [value='small']):checked) .cbc-cut-key span:last-child::before {
+  background: white;
+  border: 1px dashed #83969e;
+}
+
+.cbc-cut:has([value='done']:checked) .cbc-cut-body {
+  --middle: var(--outer);
+  --inner: var(--outer);
+}
+
+.cbc-cut:has([value='done']:checked) :is(.cbc-cut-middle, .cbc-cut-inner) {
+  border-color: transparent;
+}
+
+.cbc-cut-copy p {
+  display: none;
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--cbc-line);
+  font-size: 0.92rem;
+}
+
+.cbc-cut-copy b,
+.cbc-cut:has([value='medium']:checked) .cbc-cut-copy p:first-child,
+.cbc-cut:has([value='small']:checked) .cbc-cut-copy p:nth-child(2),
+.cbc-cut:has([value='core']:checked) .cbc-cut-copy p:nth-child(3),
+.cbc-cut:has([value='done']:checked) .cbc-cut-copy p:last-child {
+  display: block;
+}
+
+.cbc-rail,
+.cbc-heights,
+.cbc-passes {
+  font-size: clamp(0.77rem, 2.15cqi, 0.92rem);
+  line-height: 1.35;
+}
+
+.cbc-rail span,
+.cbc-heights > *,
+.cbc-passes > * {
+  display: grid;
+  place-content: center;
+  min-height: 46px;
+  padding: 8px 3px;
+  background: #e5edf0;
+  color: #274657;
+  border: 1px solid #c5d4da;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.cbc-rail small {
+  color: inherit;
+  font-size: 0.78rem;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.cbc-rail span:nth-last-child(2),
+.cbc-passes span:nth-child(3n + 2) {
+  background: #ffebd4;
+  border-color: #deae79;
+  color: #713a11;
+}
+
+.cbc-rail span:last-child,
+.cbc-passes span:nth-child(3n),
+.cbc-heights strong {
+  background: #d5f1ec;
+  border-color: #8ec8bf;
+  color: #18584b;
+}
+
+.cbc-heat {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.cbc-heights,
+.cbc-passes {
+  grid-template-columns: 0.75fr 1fr 1fr;
+}
+
+.cbc-heights .cbc-foot,
+.cbc-passes b {
+  background: #39586b;
+  color: white;
+}
+
+.cbc-heights + p,
+.cbc-rail + p {
+  max-width: 65ch;
+}
+
+.cbc-readout {
+  display: block;
+  padding: 10px;
+  border-radius: 6px;
+  background: var(--cbc-ink);
+  color: white;
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+
+@container (max-width: 620px) {
+  .cbc-cut {
+    padding: 9px;
+  }
+
+  .cbc-cut-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cbc-cut-body {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin: 14px 4px 3px;
+  }
+
+  .cbc-cut-face {
+    max-width: 160px;
+    padding: 14px;
+  }
+
+  .cbc-rail,
+  .cbc-heights,
+  .cbc-passes {
+    gap: 2px;
+  }
+
+  .cbc-rail small {
+    font-size: 0.72rem;
+  }
+}
+
 @media (width <= 850px) {
   .cbc-reason-grid,
   .cbc-choice-grid,

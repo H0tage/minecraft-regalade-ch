@@ -1,0 +1,372 @@
+<div class="cbc-survival" id="cbc-acier-panel" role="tabpanel" aria-labelledby="cbc-acier-tab" hidden>
+  <header class="cbc-survival-hero">
+    <p class="cbc-eyebrow">Create Big Cannons · Survie</p>
+    <h1>Assembler un Big Cannon en acier</h1>
+    <p>
+      Tu as percé ton canon, mais l’affût indique <i>has not finished the crafting process</i> ? Vise le bloc signalé.
+      Si tu lis <b>Medium Steel Cannon Layer</b>, tu as l’enveloppe extérieure de la chambre. Il faut encore y glisser
+      deux couches et chauffer l’ensemble.
+    </p>
+    <p class="cbc-version">Minecraft 1.21.1 · Create Big Cannons 5.11.7</p>
+  </header>
+
+  <section class="cbc-survival-step" id="cbc-acier-coupe" data-phase="Lire les pièces">
+    <div class="cbc-step-title">
+      <span>01</span>
+      <div><h2>Voir les trois couches dans une seule case</h2></div>
+    </div>
+    <p>
+      Imagine trois tubes de tailles différentes qui s’emboîtent. Place-toi face à l’ouverture, comme si tu regardais
+      dans le tube. Sélectionne chaque étape pour voir ce qui change <strong>à l’intérieur du même bloc</strong>.
+    </p>
+    <fieldset class="cbc-cut">
+      <legend>Chambre en coupe · Vue de face</legend>
+      <div class="cbc-cut-controls">
+        <label><input type="radio" name="cbc-steel-stage" value="medium" checked />1 · Medium</label>
+        <label><input type="radio" name="cbc-steel-stage" value="small" />2 · + Small</label>
+        <label><input type="radio" name="cbc-steel-stage" value="core" />3 · + Very Small</label>
+        <label><input type="radio" name="cbc-steel-stage" value="done" />4 · Après chauffe</label>
+      </div>
+      <div class="cbc-cut-body">
+        <div class="cbc-cut-face" aria-hidden="true">
+          <span class="cbc-cut-middle"
+            ><span class="cbc-cut-inner"><span>Vide</span></span></span
+          >
+        </div>
+        <div>
+          <div class="cbc-cut-key">
+            <span>Medium · extérieur</span><span>Small · milieu</span><span>Very Small · intérieur</span>
+          </div>
+          <div class="cbc-cut-copy">
+            <p>
+              <b>1 couche sur 3</b>Le grand anneau est déjà percé. Prépare un <i>Small</i> et un <i>Very Small</i>.
+              Chauffer le <i>Medium</i> seul ne donnera rien.
+            </p>
+            <p>
+              <b>2 couches sur 3</b>Le <i>Small</i> est rentré dans le <i>Medium</i>. Il manque encore l’anneau
+              intérieur. Garde la chauffe éteinte.
+            </p>
+            <p>
+              <b>3 couches sur 3</b>Le <i>Very Small</i> est en place. Le trou central doit rester libre. Tu peux
+              retirer la tête du Builder et lancer la chauffe.
+            </p>
+            <p>
+              <b>Steel Cannon Chamber</b>Les trois anneaux forment une chambre terminée. Ce nom en jeu confirme que la
+              chauffe a réussi.
+            </p>
+          </div>
+        </div>
+      </div>
+    </fieldset>
+    <p class="cbc-note">
+      <strong>Si ton canon est déjà sur son affût</strong>, coupe le levier du marteau. Vérifie les coordonnées de
+      l’erreur à l’étape 7 avant de déplacer une pièce. Si tes trois anneaux sont déjà percés, passe directement à
+      l’étape 3.
+    </p>
+  </section>
+
+  <section class="cbc-survival-step" id="cbc-acier-materiel" data-phase="Lire les pièces">
+    <div class="cbc-step-title">
+      <span>02</span>
+      <div><h2>Préparer les pièces qui te manquent</h2></div>
+    </div>
+    <div class="cbc-parts">
+      <div><b>Extérieur</b><span>Medium Steel Cannon Layer</span><strong>12 lingots</strong></div>
+      <div><b>Milieu</b><span>Small Steel Cannon Layer</span><strong>9 lingots</strong></div>
+      <div><b>Intérieur</b><span>Very Small Steel Cannon Layer</span><strong>7 lingots</strong></div>
+    </div>
+    <p>
+      Ces quantités couvrent <strong>une chambre</strong>. Si tu as déjà le <i>Medium</i>, il reste
+      <strong>16 lingots d’acier à fondre et 18 Casting Sand</strong> pour les deux autres anneaux. En partant de zéro,
+      compte 28 lingots et 27 sables de moulage.
+    </p>
+    <details class="cbc-rescue">
+      <summary>Comment fabriquer et percer les anneaux ?</summary>
+      <div class="cbc-rescue-body">
+        <ol class="cbc-numbered">
+          <li>
+            Dans un <i>Basin</i> chauffé par un <i>Blaze Burner</i> alimenté, mélange deux lingots de fer et un charbon
+            avec un <b>Mechanical Mixer</b>. Tu obtiens deux <i>Steel Ingots</i> par opération.
+          </li>
+          <li>
+            Avec la <i>Mechanical Saw</i>, découpe une bûche par moule. Pour les deux pièces manquantes, choisis
+            <b>Small Cast Mould</b> puis <b>Very Small Cast Mould</b>. Pour chaque moule, pose huit
+            <i>Casting Sand</i> autour, insère le neuvième au centre et récupère le bois à main vide.
+          </li>
+          <li>
+            Fais fondre l’acier dans le bassin chauffé avec le <b>Basin Foundry Lid</b> directement dessus. Pompe le
+            métal vers le centre du dessus du moule. Il faut 810 mB pour le <i>Small</i> et 630 mB pour le
+            <i>Very Small</i>. Démoule après refroidissement.
+          </li>
+          <li>
+            Fais tourner les pièces sur le <i>Mechanical Bearing</i>. Aligne la <b>Cannon Drill</b> alimentée en eau sur
+            leur axe. Lance-la à la même vitesse que le roulement, puis rentre la tête une fois les pièces percées.
+            Vérifie que <b>Unbored</b> a disparu de chaque nom.
+          </li>
+        </ol>
+        <p>
+          Les <a href="#tutoriels/big-cannons/big-cannon">plans de moulage et de perçage du canon en fonte</a> montrent
+          la disposition des machines aux étapes 3 à 5. Garde les moules et le métal indiqués ici. Adapte le nombre de
+          tiges à la distance à parcourir.
+        </p>
+      </div>
+    </details>
+    <p class="cbc-warning">
+      <b>Pour récupérer un anneau isolé</b>, utilise une pioche en diamant ou en netherite avec <i>Silk Touch</i>. Sans
+      cet enchantement, tu risques de récupérer de la ferraille. Si plusieurs couches sont déjà emboîtées, laisse-les
+      ensemble et termine la chambre sur place.
+    </p>
+  </section>
+
+  <section class="cbc-survival-step" id="cbc-acier-atelier" data-phase="Fabriquer la chambre">
+    <div class="cbc-step-title">
+      <span>03</span>
+      <div><h2>Poser le Cannon Builder dans le bon sens</h2></div>
+    </div>
+    <p>
+      Le <b>Cannon Builder</b> fonctionne comme un piston. Pour cet exercice, on limite sa course à un bloc avec
+      <strong>une seule tige</strong>. La pièce à ajouter part de la case A. Le <i>Medium</i> reste en B pendant les
+      deux passages.
+    </p>
+    <figure class="cbc-plan">
+      <figcaption>Vue du dessus · Quatre cases au même niveau, sans espace</figcaption>
+      <div class="cbc-rail">
+        <span><small>Arrière</small>Tige</span><span><small>Machine</small>Builder →</span>
+        <span><small>Case A</small>Small →</span><span><small>Case B</small>Medium</span>
+      </div>
+      <p>Les ouvertures des deux anneaux regardent dans l’axe de la flèche. La tête pousse de A vers B.</p>
+    </figure>
+    <ol class="cbc-numbered">
+      <li>
+        <b>Marque B au sol.</b> Pose le <i>Medium</i> dessus. Il faut trois cases libres d’un même côté, dans l’axe du
+        trou. Si le <i>Medium</i> seul est coincé entre deux pièces de ton canon, récupère uniquement cet anneau avec
+        <i>Silk Touch</i> et monte l’atelier à côté.
+      </li>
+      <li>
+        <b>Pose le Small en A</b>, contre le <i>Medium</i>. En regardant par le trou de l’un, tu dois voir à travers
+        l’autre. Avec <kbd>F3</kbd>, les deux blocs doivent être sur le même axe, par exemple est-ouest.
+      </li>
+      <li>
+        <b>Pose le Cannon Builder</b> juste derrière A, tête tournée vers le <i>Small</i>. Ajoute une
+        <i>Piston Extension Pole</i> à l’arrière du Builder, dans le prolongement de la rangée.
+      </li>
+      <li>
+        <b>Prépare deux commandes séparées.</b> Pose un bouton sur le Builder pour la prise. Sur le côté, branche une
+        <i>Hand Crank</i> à sa prise rotative pour contrôler le déplacement à la main. Attends l’étape suivante pour
+        tourner.
+      </li>
+    </ol>
+    <details class="cbc-rescue">
+      <summary>Comment fabriquer le Cannon Builder ?</summary>
+      <div class="cbc-rescue-body">
+        <p>
+          À l’établi, pose une <i>Iron Sheet</i> entre deux pépites de fer sur la première ligne. Mets un
+          <i>Andesite Casing</i> au centre et une <i>Piston Extension Pole</i> juste en dessous. Prévois une deuxième
+          tige pour l’arrière de la machine. La tête sort du Builder quand il avance.
+        </p>
+      </div>
+    </details>
+  </section>
+
+  <section class="cbc-survival-step" id="cbc-acier-passages" data-phase="Fabriquer la chambre">
+    <div class="cbc-step-title">
+      <span>04</span>
+      <div><h2>Faire deux allers-retours avec la tête</h2></div>
+    </div>
+    <p>
+      Le <b>bouton</b> fait saisir ou lâcher la pièce à chaque impulsion. La <b>manivelle</b> fait avancer ou reculer la
+      tête. Un clic droit maintenu la fait tourner dans un sens. Accroupis-toi en maintenant le clic droit pour inverser
+      le sens.
+    </p>
+    <figure class="cbc-plan">
+      <figcaption>Premier passage · Regarde la case A quand tu rentres la tête</figcaption>
+      <div class="cbc-passes">
+        <b>Position</b><b>Case A</b><b>Case B</b> <span>Au départ</span><span>Small</span><span>Medium</span>
+        <span>En butée</span><span>Tête</span><span>Medium + Small</span> <span>Au retour</span><span>Vide</span
+        ><span>Medium + Small</span>
+      </div>
+    </figure>
+    <ol class="cbc-numbered">
+      <li>
+        <b>Saisis.</b> Avec <kbd>F3</kbd>, vise le corps du Builder, tête rentrée. Si tu lis
+        <code>state: unactivated</code>, appuie une fois sur le bouton et attends qu’il ressorte. Dès que tu lis
+        <code>state: activated</code>, la prise est prête.
+      </li>
+      <li>
+        <b>Avance.</b> Tourne la manivelle jusqu’à ce que la tête occupe A. Si elle reste rentrée, essaie dans l’autre
+        sens. Le <i>Small</i> doit entrer dans le <i>Medium</i> en B. Relâche la manivelle.
+      </li>
+      <li>
+        <b>Lâche la pièce avant le retour.</b> Tête immobile et sortie, appuie une fois sur le bouton du Builder. Si tu
+        vises la tête en A avec <kbd>F3</kbd>, tu dois lire <code>attached: false</code>.
+      </li>
+      <li>
+        <b>Recule.</b> Tourne la manivelle en sens inverse pour rentrer la tête. A doit être vide et B doit contenir les
+        deux couches. Si une couche revient en A, la tête l’a gardée. Vérifie la prise avant de recommencer.
+      </li>
+    </ol>
+    <figure class="cbc-plan">
+      <figcaption>Deuxième passage · Seule la pièce à ajouter change</figcaption>
+      <div class="cbc-rail">
+        <span><small>Arrière</small>Tige</span><span><small>Machine</small>Builder →</span>
+        <span><small>Case A</small>Very Small →</span><span><small>Case B</small>Medium + Small</span>
+      </div>
+    </figure>
+    <p>
+      Pose le <b>Very Small</b> dans la case A libérée. Laisse B en place. Recommence les quatre gestes
+      <strong>saisir, avancer, lâcher, reculer</strong>. Les trois anneaux doivent maintenant tenir en B.
+    </p>
+    <p class="cbc-checkpoint">
+      <b>Avant la chauffe</b
+      ><span
+        >La tête est rentrée, A est vide et B occupe toujours une seule case. Le nom <i>Built Up Cannon</i> peut déjà
+        apparaître avec deux couches. Vérifie donc que le deuxième passage a bien eu lieu.</span
+      >
+    </p>
+  </section>
+
+  <section class="cbc-survival-step" id="cbc-acier-chauffe" data-phase="Fabriquer la chambre">
+    <div class="cbc-step-title">
+      <span>05</span>
+      <div><h2>Chauffer la case B et vérifier son nouveau nom</h2></div>
+    </div>
+    <figure class="cbc-plan">
+      <figcaption>Vue de côté · Le souffle traverse la lave avant d’arriver sur la pièce</figcaption>
+      <div class="cbc-rail cbc-heat">
+        <span><small>En rotation</small>Encased Fan →</span>
+        <span><small>Chaleur</small>Lave →</span>
+        <span><small>Cible</small>Case B</span>
+      </div>
+      <p>Contiens la lave sur les côtés et par-dessous. Laisse le trajet du souffle dégagé.</p>
+    </figure>
+    <ol class="cbc-numbered">
+      <li>
+        La pièce doit être immobile. Installe l’<b>Encased Fan</b> de façon qu’il souffle vers B. Vérifie le sens des
+        particules avant de mettre la lave. Si le ventilateur aspire vers lui, inverse sa rotation.
+      </li>
+      <li>
+        Place la lave entre le ventilateur et B. Laisse le souffle chaud atteindre la pièce pendant environ
+        <b>5 minutes</b> à vitesse normale du serveur, soit 6 000 ticks avec le réglage par défaut. La progression
+        diminue si le souffle s’arrête.
+      </li>
+      <li>
+        Vise la pièce. Quand le nom devient <b>Steel Cannon Chamber</b>, la chambre est prête. Récupère la lave avant de
+        démonter l’atelier. Si tu as travaillé à côté du canon, récupère la chambre terminée avec <i>Silk Touch</i>,
+        remets-la dans l’axe puis raccorde-la comme indiqué à l’étape 6.
+      </li>
+    </ol>
+    <p class="cbc-note">
+      <b>Si le nom ne change pas</b>, vérifie d’abord les trois couches. Avec un <i>Medium</i> seul, ou même avec
+      <i>Medium + Small</i>, prolonger la chauffe ne produira aucune chambre. Le contrôle par commande est expliqué à
+      l’étape 7.
+    </p>
+  </section>
+
+  <section class="cbc-survival-step" id="cbc-acier-pieces" data-phase="Monter le canon">
+    <div class="cbc-step-title">
+      <span>06</span>
+      <div><h2>Reconnaître les trois pièces terminées</h2></div>
+    </div>
+    <p>
+      Voici un exemple minimal en acier, vu de côté. La chambre que tu viens de fabriquer occupe la case du milieu. Pour
+      le tube à droite, prépare un <strong>autre Very Small</strong>. Celui de la chambre reste à l’intérieur.
+    </p>
+    <div class="cbc-parts">
+      <div><b>1 · Arrière</b><span>Steel Quick-Firing Breech</span><strong>Culasse</strong></div>
+      <div><b>2 · Milieu</b><span>Steel Cannon Chamber</span><strong>Chambre</strong></div>
+      <div><b>3 · Avant</b><span>Steel Cannon Barrel</span><strong>Tube</strong></div>
+    </div>
+    <ol class="cbc-numbered">
+      <li>
+        <b>Culasse.</b> Coule 9 lingots d’acier dans un <i>Sliding Breech Cast Mould</i>. Perce la pièce. Quand tu lis
+        <i>Incomplete Steel Sliding Breech</i>, fais un clic droit avec un <i>Shaft</i>, puis avec un
+        <i>Steel Sliding Breechblock</i> et enfin avec un <i>Quick-Firing Mechanism</i>.
+      </li>
+      <li>
+        <b>Chambre.</b> Utilise la pièce terminée à l’étape 5. Pour chaque chambre supplémentaire, refais le montage des
+        trois couches.
+      </li>
+      <li>
+        <b>Tube simple.</b> Coule 7 lingots d’acier dans un <i>Very Small Cast Mould</i>. Perce cette pièce et
+        chauffe-la seule comme à l’étape 5. Même avec une seule couche, la chauffe reste nécessaire.
+      </li>
+    </ol>
+    <p>
+      <b>Pour cet exemple complet</b>, compte 44 lingots à fondre et 3 à garder solides pour le
+      <i>Steel Sliding Breechblock</i>. Il se fabrique avec les trois lingots alignés verticalement et une petite roue
+      dentée de chaque côté du lingot central.
+    </p>
+    <p>
+      <b>Si tu poses les blocs séparément en survie</b>, aligne-les dans le même axe, culasse ouverte vers l’arrière.
+      Avec le <i>Cannon Welder</i>, sélectionne par clic droit la culasse puis la chambre et confirme la soudure. Répète
+      entre la chambre et le tube. Le Builder emboîte des anneaux dans une case. Le Welder relie deux cases voisines.
+    </p>
+  </section>
+
+  <section class="cbc-survival-step" id="cbc-acier-controle" data-phase="Monter le canon">
+    <div class="cbc-step-title">
+      <span>07</span>
+      <div><h2>Retrouver le bloc signalé par l’affût</h2></div>
+    </div>
+    <p>
+      Si tu lis <b>No Cannon present</b>, regarde la ligne en dessous. Le message
+      <i>Cannon block at […] has not finished the crafting process</i> donne les trois coordonnées de la pièce à
+      contrôler. Coupe le levier du marteau avant d’intervenir.
+    </p>
+    <ol class="cbc-numbered">
+      <li>
+        Ouvre <kbd>F3</kbd> et vise le bloc. Lis <b>Targeted Block</b> à droite. La ligne <i>XYZ</i> à gauche indique où
+        se tient ton personnage.
+      </li>
+      <li>
+        Compare les trois nombres. Si l’erreur indique Y = 31 et que tu vises Y = 30 avec les mêmes X et Z, regarde
+        <b>une case plus haut</b>. Vérifie le nom de ce bloc avant de toucher au canon.
+      </li>
+      <li>
+        Vérifie le modèle d’affût et la hauteur réelle de sa base avec le plan ci-dessous. Si la pièce a été déplacée
+        depuis l’erreur, réactive le levier puis lis le nouveau message.
+      </li>
+    </ol>
+    <!-- @include mount-heights.html -->
+    <details class="cbc-rescue">
+      <summary>Avec les droits de commande, comment compter les couches et suivre la chauffe ?</summary>
+      <div class="cbc-rescue-body">
+        <p>
+          Vise la case B. Dans les deux commandes, remplace les trois nombres de l’exemple par ceux de
+          <i>Targeted Block</i>. Ces commandes lisent les données du bloc sans le modifier.
+        </p>
+        <code class="cbc-readout">/data get block 120 31 -45 Layers</code>
+        <p>
+          Lis chaque champ <b>Shape</b>. Pour une chambre simple en acier, tu dois retrouver <code>very_small</code>,
+          <code>small</code> et <code>medium</code> dans la même réponse, quel que soit l’ordre. Si seul
+          <code>medium</code> apparaît, reprends à l’étape 3.
+        </p>
+        <code class="cbc-readout">/data get block 120 31 -45 Progress</code>
+        <p>
+          Pendant la chauffe, lance cette commande deux fois à quelques secondes d’intervalle. Si la valeur monte, la
+          pièce reçoit le souffle chaud. Si elle reste à zéro ou diminue, vérifie le ventilateur et la lave.
+        </p>
+        <p>
+          <b>The target block is not a block entity</b> signifie que le bloc à ces coordonnées n’a pas de données de
+          bloc à lire. Cela ne donne aucune information sur les couches du bloc voisin. Revérifie la cible avec
+          <kbd>F3</kbd>.
+        </p>
+      </div>
+    </details>
+    <p class="cbc-checkpoint">
+      <b>Dernière vérification</b
+      ><span
+        >Chaque pièce porte son nom final, les jonctions sont faites et la chambre est à la bonne hauteur. Active le
+        levier du marteau. Les commandes de l’affût et l’ouverture de la culasse rapide sont illustrées aux étapes 8 et
+        9 du <a href="#tutoriels/big-cannons/big-cannon">parcours en fonte</a>.</span
+      >
+    </p>
+    <p>
+      Pour voir la machine en mouvement, survole le <i>Cannon Builder</i> dans JEI et maintiens <kbd>W</kbd>. Pour
+      comparer les différentes épaisseurs, consulte le
+      <a href="https://create-france.com/en/wiki/built-up-cannons" target="_blank" rel="noopener noreferrer"
+        >guide illustré de Create France</a
+      >.
+    </p>
+  </section>
+</div>
