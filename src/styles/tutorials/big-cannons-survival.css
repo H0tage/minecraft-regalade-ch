@@ -845,6 +845,220 @@
   color: #6d472f;
 }
 
+/* Vues du Big Cannon en fonte. */
+#cbc-big-cannon-panel .cbc-checkpoint b {
+  display: block;
+  flex-shrink: 0;
+}
+
+.cbc-plan-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.cbc-plan {
+  margin: 14px 0;
+  padding: 16px;
+  background: var(--cbc-paper);
+  border: 1px solid var(--cbc-line);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.cbc-plan figcaption {
+  margin: 0 0 14px;
+  color: #395965;
+  font-weight: 800;
+  font-size: 0.88rem;
+}
+
+.cbc-plan p {
+  margin: 12px auto 0;
+  max-width: 38ch;
+  font-size: 0.87rem;
+  color: #45575f;
+}
+
+.cbc-profile,
+.cbc-turn,
+.cbc-sand-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: auto;
+  font-size: clamp(0.75rem, 2.2cqi, 0.94rem);
+}
+
+.cbc-profile {
+  max-width: 510px;
+  align-items: center;
+}
+
+.cbc-profile div,
+.cbc-turn b,
+.cbc-profile strong,
+.cbc-rig b {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 6px;
+  padding: 8px 2px;
+  border: 1px solid #9cb1b9;
+  background: #e3ebee;
+}
+
+.cbc-profile img {
+  width: 48px;
+  height: 48px;
+}
+
+.cbc-profile strong,
+.cbc-rig .cbc-drive {
+  color: #164f65;
+  border-color: #81b2c8;
+  background: #d4eef7;
+}
+
+.cbc-profile span {
+  font-weight: 800;
+  color: #954213;
+}
+
+.cbc-parts {
+  display: grid;
+  gap: 4px;
+}
+
+.cbc-parts div {
+  display: grid;
+  grid-template-columns: 1fr 2fr auto;
+  align-items: center;
+  padding: 10px 14px;
+  gap: 3px 12px;
+  border-left: 3px solid var(--cbc-cyan);
+  background: var(--cbc-paper);
+}
+
+.cbc-parts strong {
+  color: #954213;
+}
+
+.cbc-sand-grid {
+  width: 144px;
+  grid-auto-rows: 48px;
+}
+
+.cbc-sand-grid span {
+  background: #b79770 url('../assets/big-cannons/casting-sand.png') center / cover;
+  border: 1px solid #886944;
+  image-rendering: pixelated;
+}
+
+.cbc-sand-grid b {
+  display: grid;
+  place-items: center;
+  color: white;
+  background: #6c4528;
+  font-size: 1.1rem;
+}
+
+.cbc-layers {
+  display: grid;
+  max-width: 288px;
+  margin: auto;
+  font-size: 0.89rem;
+}
+
+.cbc-layers div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 48px;
+  padding: 0 12px;
+  border: 1px solid #bc926e;
+  background: #ffeddb;
+  color: #613b1e;
+}
+
+.cbc-rig {
+  display: grid;
+  grid-template-columns: auto minmax(110px, 175px) minmax(0, 1fr);
+  gap: 2px 12px;
+  align-items: center;
+  max-width: 570px;
+  margin: auto;
+  text-align: left;
+  font-size: 0.91rem;
+}
+
+.cbc-rig b {
+  text-align: center;
+  align-self: stretch;
+}
+
+.cbc-rig span:nth-child(3n + 1) {
+  font-weight: 800;
+  color: #395965;
+  text-align: right;
+}
+
+.cbc-rig .cbc-gap {
+  background: white;
+  border-style: dashed;
+  color: #45616c;
+}
+
+.cbc-turn {
+  width: min(100%, 300px);
+  grid-template-rows: repeat(3, 48px);
+  outline: 1px dashed #b3c5cb;
+  background-image:
+    linear-gradient(to right, #d8e2e6 1px, transparent 1px), linear-gradient(#d8e2e6 1px, transparent 1px);
+  background-size: calc(100% / 3) 48px;
+}
+
+.cbc-turn b {
+  grid-column: 2;
+}
+
+.cbc-turn-flat b {
+  grid-column: auto;
+  grid-row: 2;
+}
+
+.cbc-turn b:nth-child(2) {
+  color: #713515;
+  border-color: #cf7e4d;
+  background: #ffdec4;
+}
+
+@container (max-width: 620px) {
+  .cbc-plan-pair {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .cbc-plan {
+    padding: 12px 8px;
+    margin: 8px 0;
+  }
+
+  .cbc-parts div {
+    grid-template-columns: 1fr auto;
+  }
+
+  .cbc-parts span {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .cbc-rig {
+    grid-template-columns: auto 38% 1fr;
+    column-gap: 7px;
+    font-size: 0.8rem;
+  }
+}
+
 @media (width <= 850px) {
   .cbc-reason-grid,
   .cbc-choice-grid,

@@ -1,177 +1,543 @@
 <div class="cbc-survival" id="cbc-big-cannon-panel" role="tabpanel" aria-labelledby="cbc-big-cannon-tab">
   <header class="cbc-survival-hero">
-    <p class="cbc-eyebrow">Create Big Cannons · Big Cannon</p>
+    <p class="cbc-eyebrow">Create Big Cannons · Survie</p>
     <h1>Construire un Big Cannon de trois blocs</h1>
     <p>
-      Pour un premier modèle en survie, pars sur la <strong>fonte</strong> et une
-      <strong>culasse à ouverture manuelle</strong>. Tu obtiens un canon compact que tu peux recharger d’un clic droit
-      en le laissant assemblé sur son affût.
+      Tu vas fabriquer un canon en <strong>fonte</strong> sur un <strong>affût fixe</strong>, avec une culasse qui
+      s’ouvre à la main. Tu le coules debout, tu perces les trois pièces ensemble, puis tu couches le tout à son
+      emplacement définitif. Après le premier tir, tu peux recharger par l’arrière sans démonter le canon.
     </p>
+    <p class="cbc-version">Minecraft 1.21.1 · Create 6.0.10 · Create Big Cannons 5.11.7</p>
   </header>
 
-  <section class="cbc-survival-step" id="cbc-big-moulds" data-phase="Préparer le canon">
+  <section class="cbc-survival-step" id="cbc-big-moulds" data-phase="Préparer le chantier">
     <div class="cbc-step-title">
       <span>01</span>
-      <div><h2>Choisir les trois bons moules</h2></div>
+      <div><h2>Repérer les trois pièces et leurs moules</h2></div>
     </div>
     <p>
-      Voici le canon vu de côté, de l’arrière vers la bouche. Chaque pièce occupe <strong>un bloc</strong>. Le nom en
-      gras est celui du moule à chercher dans JEI en anglais.
+      Place-toi sur le côté du futur canon. Dans tous les plans,
+      <strong>tu recharges à gauche et le boulet part à droite</strong>. La chambre reste au centre pendant toute la
+      construction.
     </p>
-    <div class="cbc-fluid-scene" aria-label="Les trois blocs du Big Cannon dans l’ordre">
-      <article>
-        <img src="assets/big-cannons/cast-iron-breech-side.png" alt="" /><b>Sliding Breech Cast Mould</b>
-        <span>Bloc 1 · Culasse. C’est par ici que tu recharges. Prévois 9 lingots de fonte.</span>
-      </article>
-      <i aria-hidden="true">→</i>
-      <article>
-        <img src="assets/big-cannons/cast-iron-chamber-side.png" alt="" /><b>Medium Cast Mould</b>
-        <span>Bloc 2 · Chambre. Elle reçoit la charge de poudre. Prévois 12 lingots de fonte.</span>
-      </article>
-      <i aria-hidden="true">→</i>
-      <article>
-        <img src="assets/big-cannons/cast-iron-barrel-side.png" alt="" /><b>Very Small Cast Mould</b>
-        <span>Bloc 3 · Tube. Son extrémité ouverte forme la bouche. Prévois 7 lingots de fonte.</span>
-      </article>
+    <figure class="cbc-plan">
+      <figcaption>Vue de côté · Une case par bloc</figcaption>
+      <div class="cbc-profile">
+        <div><img src="assets/big-cannons/cast-iron-breech-side.png" alt="" /><b>1 · Culasse</b></div>
+        <div><img src="assets/big-cannons/cast-iron-chamber-side.png" alt="" /><b>2 · Chambre</b></div>
+        <div><img src="assets/big-cannons/cast-iron-barrel-side.png" alt="" /><b>3 · Tube</b></div>
+        <span>Arrière</span><strong>Affût fixe</strong><span>Tir →</span>
+      </div>
+    </figure>
+    <p>
+      Pose la <b>Mechanical Saw</b> lame vers le haut et branche-la à une source de rotation. Cherche <b>Cast Mould</b>
+      dans JEI. Pour chaque ligne, règle le filtre de sortie de la scie sur le moule indiqué, puis dépose une bûche sur
+      la lame. Change le filtre avant la bûche suivante.
+    </p>
+    <div class="cbc-parts">
+      <div><b>1 · Culasse</b><span>Sliding Breech Cast Mould</span><strong>9 lingots</strong></div>
+      <div><b>2 · Chambre</b><span>Medium Cast Mould</span><strong>12 lingots</strong></div>
+      <div><b>3 · Tube</b><span>Very Small Cast Mould</span><strong>7 lingots</strong></div>
     </div>
+    <details class="cbc-rescue">
+      <summary>Comment régler la scie si je n’ai encore aucun moule ?</summary>
+      <div class="cbc-rescue-body">
+        <p>
+          Prends un <b>List Filter</b> de Create et ouvre-le avec un clic droit dans le vide. Sélectionne
+          <i>Allow-List</i> et fais glisser depuis JEI le seul moule souhaité dans la grille du filtre. Valide, puis
+          applique le filtre sur la petite case de la scie.
+        </p>
+        <p>
+          Sans filtre, la scie alterne entre les résultats possibles. Tu risques donc de consommer bien plus de trois
+          bûches pour récupérer les bonnes formes.
+        </p>
+      </div>
+    </details>
     <p class="cbc-note">
-      <strong>Pourquoi « Very Small » ?</strong> C’est la taille qui donne le <i>Cast Iron Cannon Barrel</i>, le tube du
-      Big Cannon en fonte. Les mots <i>Very Small</i> décrivent son épaisseur extérieure. Tu trouveras le détail des
-      cinq tailles à la fin du parcours.
+      <strong>Pourquoi prendre le plus petit moule pour un grand canon ?</strong> En fonte, le <i>Very Small</i> donne
+      le tube du Big Cannon. Le <i>Medium</i> donne sa chambre, plus épaisse, qui accueille la charge. Le choix du moule
+      détermine la forme de chaque bloc. Pour allonger le canon, il faudrait ajouter des étages à la coulée.
     </p>
   </section>
 
-  <section class="cbc-survival-step" id="cbc-big-supplies" data-phase="Préparer le canon">
+  <section class="cbc-survival-step" id="cbc-big-supplies" data-phase="Préparer le chantier">
     <div class="cbc-step-title">
       <span>02</span>
-      <div><h2>Réunir le matériel</h2></div>
+      <div><h2>Préparer le matériel et choisir l’emplacement</h2></div>
     </div>
-    <ul>
-      <li>
-        <b>3 bûches</b> à passer dans la scie mécanique (<i>Mechanical Saw</i>), une pour chacun des trois moules. Comme
-        une bûche a plusieurs découpes possibles, règle le filtre de sortie de la scie sur le moule voulu.
-      </li>
-      <li>
-        <b>27 Casting Sand</b> (sables de moulage). À l’établi, 2 sables + 1 terre + 1 boule d’argile donnent 1 Casting
-        Sand. Pour les trois étages, compte 54 sables, 27 terres et 27 boules d’argile.
-      </li>
-      <li>
-        <b>31 lingots de fonte</b> pour le corps et la culasse. Pour en obtenir un, compacte 1 lingot de fer et 1
-        charbon dans un bassin sous une presse mécanique, chauffé par un brûleur à Blaze allumé. Fais fondre
-        <b>28 lingots</b> sous un <i>Basin Foundry Lid</i> et garde les <b>3 autres solides</b> pour le bloc coulissant.
-      </li>
-      <li>
-        Pour finir la culasse, prépare <b>1 Shaft</b>, <b>1 Cast Iron Sliding Breechblock</b> (les 3 lingots réservés et
-        2 petites roues dentées) et <b>1 Quick-Firing Mechanism</b>. Dans JEI, survole chaque pièce et appuie sur
-        <kbd>R</kbd> pour voir sa recette.
-      </li>
-    </ul>
     <p>
-      Pour l’atelier, garde à portée une pompe et des tuyaux Create, un <i>Mechanical Bearing</i>, une
-      <i>Cannon Drill</i>, des <i>Piston Extension Poles</i> et une arrivée d’eau. Pour le premier essai, prépare un
-      <i>Fixed Cannon Mount</i>, un levier, un bouton, un <i>Solid Shot</i> et une <i>Powder Charge</i>.
+      Marque au sol le bloc où tu veux avoir <strong>le milieu du canon</strong>. Construis autour une base pleine de 3
+      × 3 blocs et dégage neuf blocs de hauteur au-dessus pour la foreuse et ses tiges. Garde un accès sous le centre
+      pour l’axe du roulement et de la place sur les côtés pour les tuyaux.
+    </p>
+    <div class="cbc-recipe-pairs">
+      <article>
+        <h3>Pour la coulée</h3>
+        <p><b>3 bûches</b> pour les moules réutilisables de l’étape 1.</p>
+        <p>
+          <b>27 Casting Sand</b> pour les trois étages. À l’établi, mélange 2 sables, 1 terre et 1 boule d’argile par
+          bloc. Au total, il te faut 54 sables, 27 terres et 27 boules d’argile.
+        </p>
+        <p><b>28 Cast Iron Ingots</b> à faire fondre.</p>
+      </article>
+      <article>
+        <h3>À garder pour la culasse</h3>
+        <p><b>3 autres Cast Iron Ingots</b> à garder solides, soit <strong>31 lingots de fonte</strong> en tout.</p>
+        <p>
+          Ajoute <b>1 Shaft</b>, <b>3 Cogwheels</b>, <b>1 Large Cogwheel</b> et <b>1 levier</b>. Tu fabriqueras les deux
+          mécanismes à l’étape 6.
+        </p>
+      </article>
+    </div>
+    <p>
+      Pour produire la fonte, mets <b>1 lingot de fer et 1 charbon</b> dans un <i>Basin</i> chauffé par un
+      <i>Blaze Burner</i> alimenté. Place une <i>Mechanical Press</i> en rotation deux blocs au-dessus du bassin, avec
+      une case libre entre les deux. Répète la recette pour obtenir les 31 lingots.
+    </p>
+    <div class="cbc-workshop-list">
+      <h3>Machines et outils à avoir sous la main</h3>
+      <ul>
+        <li>1 <i>Mechanical Saw</i> et 1 <i>List Filter</i></li>
+        <li>1 <i>Mechanical Press</i></li>
+        <li>1 <i>Basin</i>, 1 <i>Blaze Burner</i> et du combustible</li>
+        <li>1 <i>Basin Foundry Lid</i></li>
+        <li>Des <i>Fluid Pipes</i> et 1 <i>Mechanical Pump</i> réutilisable</li>
+        <li>1 <i>Mechanical Bearing</i> et 1 <i>Cannon Drill</i></li>
+        <li>4 <i>Piston Extension Poles</i> en plus de la foreuse</li>
+        <li>1 <i>Gearshift</i> et 1 <i>Sequenced Gearshift</i></li>
+        <li>1 bouton et 1 <i>Wrench</i></li>
+        <li>Une arrivée d’eau et de la rotation Create</li>
+      </ul>
+    </div>
+    <p>
+      Pour l’essai, prévois aussi <b>1 Fixed Cannon Mount</b>, un deuxième levier, <b>1 Solid Shot</b> et
+      <b>1 Powder Charge</b>. Tu peux réutiliser le bouton. Dans JEI, survole un objet et appuie sur <kbd>R</kbd> pour
+      sa recette ou maintiens <kbd>W</kbd> quand une animation de démonstration est disponible.
     </p>
   </section>
 
-  <section class="cbc-survival-step" id="cbc-big-casting" data-phase="Fabriquer les trois blocs">
+  <section class="cbc-survival-step" id="cbc-big-casting" data-phase="Mouler et couler">
     <div class="cbc-step-title">
       <span>03</span>
-      <div><h2>Couler les trois blocs ensemble</h2></div>
+      <div><h2>Monter le moule de bas en haut</h2></div>
+    </div>
+    <p>
+      Commence par la culasse. Chaque étage occupe les neuf cases d’un carré de <strong>3 × 3</strong>. Le neuvième
+      sable se met dans le bois. Si tu le poses par-dessus, tu occupes la place du prochain moule.
+    </p>
+    <div class="cbc-plan-pair">
+      <figure class="cbc-plan">
+        <figcaption>Vue du dessus · Un étage</figcaption>
+        <div class="cbc-sand-grid" aria-hidden="true">
+          <span></span><span></span><span></span> <span></span><b>M</b><span></span> <span></span><span></span
+          ><span></span>
+        </div>
+        <p><b>M</b> représente le moule en bois. Pose les huit sables autour, coins compris.</p>
+      </figure>
+      <figure class="cbc-plan">
+        <figcaption>Vue de côté · Les trois étages</figcaption>
+        <div class="cbc-layers">
+          <div><b>3 · Haut</b>Very Small</div>
+          <div><b>2 · Milieu</b>Medium</div>
+          <div><b>1 · Bas</b>Sliding Breech</div>
+        </div>
+        <p>Commence en bas et conserve exactement le même centre à chaque étage.</p>
+      </figure>
     </div>
     <ol class="cbc-numbered">
       <li>
-        Sur un sol plein, pose le <b>Sliding Breech Cast Mould</b>. Entoure-le de <b>8 blocs de Casting Sand</b> au même
-        niveau, coins compris. Vu du dessus, tu dois voir un carré de 3 × 3 avec le bois au centre.
+        Pose le <b>Sliding Breech Cast Mould</b> sur le repère central. Entoure-le de huit blocs de
+        <b>Casting Sand</b> comme sur le plan.
       </li>
       <li>
-        Fais un <b>clic droit avec le neuvième Casting Sand</b> sur le bois, puis un <b>clic droit à main vide</b> au
-        même endroit. Le moule en bois revient dans ton inventaire. Le premier étage est prêt.
+        Prends le <b>neuvième Casting Sand</b> et fais un clic droit sur le moule, sans t’accroupir. Puis fais un autre
+        clic droit au centre, <b>à main vide</b>. Tu récupères le bois et son empreinte reste dans le sable.
       </li>
       <li>
-        Refais le même carré juste au-dessus avec le <b>Medium Cast Mould</b>, puis un troisième avec le
-        <b>Very Small Cast Mould</b>. Les trois centres doivent être alignés verticalement.
+        Pose le <b>Medium Cast Mould</b> juste au-dessus de cette empreinte. Refais le tour en sable, remplis le centre
+        et récupère le bois.
       </li>
       <li>
-        Amène le tuyau de fonte liquide <b>sur le dessus, au centre de la colonne</b>. Oriente la pompe vers le moule et
-        transfère <b>2 520 mB</b>. Tu peux alimenter la colonne en plusieurs fois. Le refroidissement commence quand
-        elle est pleine.
-      </li>
-      <li>
-        Attends la solidification. Si tu poses un comparateur contre le moule, il passe à <b>15</b> quand la coulée est
-        terminée. Fais alors un clic droit sur l’enveloppe extérieure pour dégager le canon.
+        Recommence une dernière fois avec le <b>Very Small Cast Mould</b>. Garde le dessus de ce dernier étage
+        accessible pour le tuyau.
       </li>
     </ol>
     <p class="cbc-checkpoint">
-      <b>Avant de continuer</b
+      <b>Avant de verser</b
       ><span
-        >Tu dois voir trois pièces métalliques jointes. Le mot <i>Unbored</i> dans leur nom indique qu’elles attendent
-        le passage de la foreuse. Garde les trois blocs ensemble.</span
+        >Tu as un seul cube de 3 × 3 × 3, les trois moules en bois dans ton inventaire et les 27 sables en place.</span
       >
     </p>
   </section>
 
-  <section class="cbc-survival-step" id="cbc-big-boring" data-phase="Fabriquer les trois blocs">
+  <section class="cbc-survival-step" id="cbc-big-foundry" data-phase="Mouler et couler">
     <div class="cbc-step-title">
       <span>04</span>
-      <div><h2>Aléser la colonne et terminer la culasse</h2></div>
+      <div><h2>Fondre les 28 lingots et remplir le moule</h2></div>
+    </div>
+    <div class="cbc-workshop-diagram">
+      <div class="top"><b>Basin Foundry Lid</b><span>Couvercle</span></div>
+      <div><b>Basin</b><span>28 lingots</span></div>
+      <div class="bottom"><b>Blaze Burner</b><span>Allumé</span></div>
+      <div class="out">
+        <strong>Du flanc du bassin au sommet du moule</strong
+        ><span
+          >Branche le tuyau sur le côté du Basin. La pompe envoie le métal vers le haut, puis le dernier tuyau descend
+          sur la case centrale du troisième étage.</span
+        >
+      </div>
     </div>
     <ol class="cbc-numbered">
       <li>
-        Tu peux travailler à la verticale. Place le <b>Mechanical Bearing</b> sous la culasse, face mobile vers le haut,
-        et la <b>Cannon Drill</b> au-dessus du tube, tête vers le bas. Le roulement entraîne la pièce et la foreuse
-        avance dans son axe. Laisse la place aux tiges d’extension derrière la foreuse pour qu’elle puisse parcourir les
-        trois blocs.
+        Récupère tes lingots et enlève la presse. Mets les <b>28 lingots</b> à fondre dans le bassin. Pose le
+        <b>Basin Foundry Lid directement sur le Basin</b>, sans espace. Le couvercle se fabrique avec quatre
+        <i>Andesite Alloys</i>, trois en ligne et un au-dessus au milieu.
       </li>
       <li>
-        Relie la foreuse à l’eau avec un tuyau et une pompe. Entraîne le roulement et la foreuse à la
-        <b>même vitesse de rotation</b>. Vérifie que la tête avance vers le métal. Quand elle a traversé les trois
-        blocs, inverse son mouvement pour la retirer. Les pièces usinées ont perdu la mention <i>Unbored</i>.
+        Fais tourner la <b>Mechanical Pump</b>. Vérifie que sa flèche va du bassin vers le moule. Un clic de
+        <i>Wrench</i> sur la pompe permet d’inverser le débit. Garde le brûleur alimenté pendant que la coulée avance.
       </li>
       <li>
-        Arrête l’assemblage sur le roulement pour retrouver des blocs avec lesquels interagir. Sur la culasse encore
-        <i>Incomplete</i>, fais un clic droit avec le <b>Shaft</b>, puis un autre avec le
-        <b>Cast Iron Sliding Breechblock</b>.
+        Chaque lingot donne <b>90 mB</b>. Laisse la pompe transférer les <b>2 520 mB</b> au fur et à mesure. La culasse
+        prend 810 mB, la chambre 1 080 mB et le tube 630 mB.
       </li>
       <li>
-        Fais un dernier clic droit sur la culasse terminée avec le <b>Quick-Firing Mechanism</b>. Elle devient une
-        <b>Cast Iron Quick-Firing Breech</b>. C’est cette amélioration qui permet de l’ouvrir à la main.
+        Quand la colonne est pleine, laisse le métal refroidir. Un comparateur contre le moulage indique de 0 à 14
+        pendant le remplissage et passe à <b>15</b> quand le démoulage est possible.
+      </li>
+      <li>
+        Enlève le tuyau du dessus. Fais un clic droit sur l’enveloppe de sable durcie pour la retirer. Dégage tout le
+        pourtour sans miner les trois pièces métalliques.
       </li>
     </ol>
+    <p class="cbc-checkpoint">
+      <b>Résultat</b
+      ><span
+        >Tu vois une colonne de trois pièces en fonte. La mention <i>Unbored</i> signifie que la pièce est encore
+        pleine. Les trois blocs sont déjà reliés grâce à la coulée commune.</span
+      >
+    </p>
   </section>
 
-  <section class="cbc-survival-step" id="cbc-big-mount" data-phase="Utiliser le canon">
+  <section class="cbc-survival-step" id="cbc-big-boring" data-phase="Usiner le canon">
     <div class="cbc-step-title">
       <span>05</span>
-      <div><h2>Poser le canon sur l’affût et faire un premier essai</h2></div>
+      <div><h2>Aléser les trois blocs à la verticale</h2></div>
+    </div>
+    <p>
+      L’alésage consiste à percer les pièces dans la longueur. Le <b>Mechanical Bearing</b> fait tourner la colonne. La
+      <b>Cannon Drill</b> avance dans le métal comme un piston et consomme de l’eau. Les deux machines ont besoin de
+      rotation. Prévois de pouvoir inverser la foreuse séparément, par exemple avec un <i>Gearshift</i> sur sa
+      transmission.
+    </p>
+    <figure class="cbc-plan">
+      <figcaption>Vue de côté · Tous les blocs sur le même axe vertical</figcaption>
+      <div class="cbc-rig">
+        <span>6 à 9</span><b>4 tiges</b><span>Une par case, au-dessus de la foreuse</span> <span>5</span
+        ><b class="cbc-drive">Cannon Drill ↓</b><span>Eau et rotation par les côtés</span> <span>4</span
+        ><b class="cbc-gap">Air</b><span>Une case libre au départ</span> <span>3</span><b>Tube</b
+        ><span>Very Small</span> <span>2</span><b>Chambre</b><span>Medium</span> <span>1</span><b>Culasse</b
+        ><span>Sliding Breech</span> <span>0</span><b class="cbc-drive">Mechanical Bearing ↑</b
+        ><span>À la place du repère au sol</span>
+      </div>
+    </figure>
+    <ol class="cbc-numbered">
+      <li>
+        <b>En bas.</b> Retire uniquement le bloc de sol qui touche la culasse. Mets le <i>Mechanical Bearing</i> à sa
+        place, face mobile vers le haut, au contact de la culasse. Règle le roulement sur
+        <b>Always Place when Stopped</b> pour qu’il repose les blocs quand tu couperas la rotation. Branche son axe
+        par-dessous.
+      </li>
+      <li>
+        <b>En haut.</b> Laisse une case vide au-dessus du tube. Au niveau suivant, place la <i>Cannon Drill</i> tête
+        vers le bas. Empile les quatre <i>Piston Extension Poles</i> dans son dos, à la verticale. La tête doit
+        parcourir une case d’air, puis les trois pièces.
+      </li>
+      <li>
+        <b>Sur les côtés.</b> Relie un axe à la prise mécanique de la foreuse. Sur l’autre paire de faces, raccorde un
+        tuyau à une pompe dirigée vers la foreuse. Fais circuler l’eau avant d’avancer.
+      </li>
+      <li>
+        <b>Démarre le roulement en premier.</b> Vérifie que les trois pièces tournent ensemble. Lance ensuite la foreuse
+        dans le sens qui fait descendre la tête. Essaie <b>16 RPM sur chaque machine</b> pour commencer. La foreuse doit
+        tourner au moins aussi vite que le roulement.
+      </li>
+      <li>
+        <b>Attends la fin de la course.</b> Des chutes de métal tombent pendant le perçage. Inverse la foreuse pour
+        rentrer complètement la tête, puis arrête le roulement en mode de dépose des blocs à l’arrêt. Retire les
+        machines une fois les pièces redevenues fixes.
+      </li>
+    </ol>
+    <p class="cbc-checkpoint">
+      <b>Contrôle les noms</b
+      ><span
+        >En haut, <i>Cast Iron Cannon Barrel</i>. Au milieu, <i>Cast Iron Cannon Chamber</i>. En bas,
+        <i>Incomplete Cast Iron Sliding Breech</i>. Si tu lis encore <i>Unbored</i> sur une pièce, le perçage reste à
+        finir.</span
+      >
+    </p>
+  </section>
+
+  <section class="cbc-survival-step" id="cbc-big-breech" data-phase="Usiner le canon">
+    <div class="cbc-step-title">
+      <span>06</span>
+      <div><h2>Terminer la culasse en trois clics</h2></div>
+    </div>
+    <p>
+      Une culasse <i>Incomplete</i> est déjà percée. Il lui manque ses pièces mobiles. Fabrique les deux objets suivants
+      à l’établi, puis utilise-les sur le bloc du bas.
+    </p>
+    <div class="cbc-recipe-pairs">
+      <article>
+        <h3>Cast Iron Sliding Breechblock</h3>
+        <p>
+          Aligne les trois lingots de fonte réservés dans la colonne centrale. Mets une petite roue dentée à gauche du
+          lingot du milieu et une autre à droite.
+        </p>
+      </article>
+      <article>
+        <h3>Quick-Firing Mechanism</h3>
+        <p>
+          Place une petite roue dentée à gauche d’une grande roue dentée. Pose un levier juste au-dessus de la grande
+          roue.
+        </p>
+      </article>
+    </div>
+    <ol class="cbc-numbered">
+      <li>Sur le côté du bloc <i>Incomplete</i>, fais un clic droit avec <b>1 Shaft</b>.</li>
+      <li>
+        Sur le même bloc, fais un clic droit avec le <b>Cast Iron Sliding Breechblock</b>. Le mot
+        <i>Incomplete</i> disparaît.
+      </li>
+      <li>
+        Fais un dernier clic droit avec le <b>Quick-Firing Mechanism</b>. Vérifie que tu lis
+        <b>Cast Iron Quick-Firing Breech</b>. C’est cette version qui s’ouvre à la main sur l’affût.
+      </li>
+    </ol>
+    <p class="cbc-note">
+      <strong>Garde la colonne entière.</strong> En survie, une pioche ordinaire peut réduire les pièces en ferraille.
+      Même si tu récupères les blocs avec <i>Silk Touch</i>, les poser côte à côte ne rétablit pas leur liaison.
+    </p>
+  </section>
+
+  <section class="cbc-survival-step" id="cbc-big-pivot" data-phase="Installer et essayer">
+    <div class="cbc-step-title">
+      <span>07</span>
+      <div><h2>Coucher le canon sans le casser</h2></div>
+    </div>
+    <p>
+      Repère la <strong>chambre</strong>, le bloc du milieu. Elle sert de pivot. Place-toi de façon à avoir la future
+      direction du tir sur ta droite. Dégage les cases à gauche et à droite de la chambre.
+    </p>
+    <div class="cbc-plan-pair">
+      <figure class="cbc-plan">
+        <figcaption>Avant · Roulement derrière la chambre</figcaption>
+        <div class="cbc-turn"><b>Tube</b><b>Chambre</b><b>Culasse</b></div>
+        <p>La face mobile touche le dos de la chambre. L’axe du roulement pointe vers toi.</p>
+      </figure>
+      <figure class="cbc-plan">
+        <figcaption>Après · Un quart de tour à droite</figcaption>
+        <div class="cbc-turn cbc-turn-flat"><b>Culasse</b><b>Chambre</b><b>Tube</b></div>
+        <p>La chambre reste en place. La case que la culasse vient de quitter est libre pour l’affût.</p>
+      </figure>
     </div>
     <ol class="cbc-numbered">
       <li>
-        Pour coucher le canon d’un seul tenant, fixe la colonne à un <b>Mechanical Bearing</b> dont l’axe est
-        horizontal. Un <b>Sequenced Gearshift</b> réglé sur un quart de tour (90°) permet de la basculer. Règle le
-        roulement pour qu’il repose les blocs à l’arrêt.
+        Réutilise le <b>Mechanical Bearing</b>. Cette fois, place-le à l’horizontale derrière la chambre, exactement à
+        sa hauteur. Vérifie à nouveau le réglage <b>Always Place when Stopped</b>. Avec
+        <i>Only Place near Initial Angle</i>, le canon ne se reposera pas après un quart de tour.
       </li>
       <li>
-        Place le <b>Fixed Cannon Mount</b> juste sous le bloc central, face de fixation vers le haut. Laisse l’arrière
-        de la culasse accessible et la bouche libre. Active un levier sur la <b>face marquée d’un marteau</b> pour
-        assembler le canon.
+        Relie directement le roulement à la sortie d’un <b>Sequenced Gearshift</b>. Ouvre-le par clic droit. Programme
+        <b>Turn</b> avec <b>Angle</b> réglé sur <b>90°</b>, puis <b>End</b>. Alimente l’entrée en rotation et déclenche
+        la séquence avec un bouton.
       </li>
       <li>
-        À main vide, fais un clic droit <b>sur le côté de la culasse</b> pour l’ouvrir. Passe derrière le canon. Fais un
-        clic droit dans l’ouverture avec le <b>Solid Shot</b>, puis un autre avec <b>une Powder Charge</b>. Referme la
-        culasse d’un clic sur le côté.
-      </li>
-      <li>
-        Laisse le levier activé et appuie sur un bouton placé sur la <b>face de tir</b>, à l’opposé du marteau. Pour
-        recharger, rouvre la culasse sur le côté.
+        Vérifie que le tube arrive du côté voulu. S’il pointe à gauche, fais deux autres quarts de tour dans le même
+        sens, après avoir dégagé l’espace. Une fois le canon immobile et reposé, retire le roulement latéral.
       </li>
     </ol>
   </section>
 
-  <section class="cbc-survival-step" id="cbc-big-sizes" data-phase="Choisir une variante">
+  <section class="cbc-survival-step" id="cbc-big-mount" data-phase="Installer et essayer">
     <div class="cbc-step-title">
-      <span>06</span>
-      <div><h2>À quoi servent les moules Small, Large et Very Large ?</h2></div>
+      <span>08</span>
+      <div><h2>Installer l’affût et ses deux commandes</h2></div>
+    </div>
+    <p>
+      Fabrique un <b>Fixed Cannon Mount</b> à l’établi. Place un <i>Andesite Casing</i> au milieu, une poudre à canon de
+      chaque côté et une <i>Iron Sheet</i> au-dessus. Rebouche le trou du roulement dans le sol. Pose l’affût sur ce
+      repère, face de fixation vers le haut, <strong>directement sous la chambre</strong>.
+    </p>
+    <div class="cbc-mount-faces">
+      <article>
+        <img src="assets/big-cannons/cannon-mount-hammer-face.png" alt="" /><b>Marteau · Levier</b
+        ><span>Active le levier et laisse-le enclenché. Les trois blocs forment maintenant un canon assemblé.</span>
+      </article>
+      <article>
+        <img src="assets/big-cannons/cannon-mount-firing-face.png" alt="" /><b>Canon allumé · Bouton</b
+        ><span>La face opposée commande le tir. Pose le bouton ici et attends d’avoir chargé pour appuyer.</span>
+      </article>
+    </div>
+    <p>
+      Les réglages latéraux de l’affût fixe servent à choisir l’inclinaison (<i>Pitch</i>) et la direction (<i>Yaw</i>).
+      Pour les repérer, vise les petites commandes sur les côtés. Cet affût fonctionne sans axe moteur. Pour les deux
+      commandes de redstone, accroupis-toi au moment de poser le levier ou le bouton si le clic ouvre un réglage.
+    </p>
+    <details class="cbc-rescue">
+      <summary>J’ai fabriqué le Cannon Mount orientable. Où va le canon ?</summary>
+      <div class="cbc-rescue-body">
+        <p>
+          Sur le modèle orientable posé au sol, la chambre se trouve <b>deux blocs au-dessus de la base</b>. La partie
+          tournante occupe la case intermédiaire. Sur le plan de l’étape 5, mets donc la base au niveau 0 et la chambre
+          au niveau 2.
+        </p>
+        <p>
+          Le levier du marteau garde le canon assemblé. Utilise une <i>Hand Crank</i> sur les entrées de rotation pour
+          régler séparément la hauteur et la direction. Le bouton de tir reste sur la face opposée au marteau.
+        </p>
+      </div>
+    </details>
+  </section>
+
+  <section class="cbc-survival-step" id="cbc-big-loading" data-phase="Installer et essayer">
+    <div class="cbc-step-title">
+      <span>09</span>
+      <div><h2>Charger par l’arrière et faire un premier tir</h2></div>
+    </div>
+    <div class="cbc-ammo-identity">
+      <article>
+        <img src="assets/big-cannons/solid-shot.png" alt="" />
+        <div><b>1 · Solid Shot</b><span>Le boulet plein entre en premier. Il s’utilise tel quel.</span></div>
+      </article>
+      <article>
+        <img src="assets/big-cannons/powder-charge.png" alt="" />
+        <div><b>2 · Powder Charge</b><span>La charge entre ensuite. Une seule pour cette chambre.</span></div>
+      </article>
+    </div>
+    <details class="cbc-rescue">
+      <summary>Fabriquer le boulet et la charge dans Create Big Cannons</summary>
+      <div class="cbc-rescue-body">
+        <p>
+          <b>Solid Shot.</b> À l’établi, remplis la première ligne avec une pépite de fer, un lingot de fer et une
+          pépite de fer. Mets trois lingots de fer sur la deuxième ligne et une dalle en bois au centre de la dernière.
+        </p>
+        <p>
+          <b>Powder Charge.</b> À l’établi, place une laine entre deux ficelles sur une même colonne pour obtenir une
+          <i>Empty Powder Charge</i>. Compacte trois <i>Gunpowder</i> dans le bassin sous la presse pour obtenir une
+          <i>Packed Gunpowder</i>. Combine ces deux objets dans la grille de fabrication.
+        </p>
+      </div>
+    </details>
+    <ol class="cbc-numbered">
+      <li>
+        Vérifie que la trajectoire est dégagée, loin des constructions et des joueurs. Garde le levier du marteau
+        activé.
+      </li>
+      <li>
+        À main vide, fais un clic droit <b>sur le côté</b> de la culasse pour l’ouvrir. Déplace-toi ensuite derrière le
+        canon, du côté gauche du plan.
+      </li>
+      <li>
+        Vise <b>l’ouverture arrière</b>. Fais un clic droit avec le <b>Solid Shot</b>, puis un autre au même endroit
+        avec <b>une seule Powder Charge</b>. Le boulet avance dans le tube et la charge prend sa place dans la chambre.
+      </li>
+      <li>
+        Reviens sur le côté et referme la culasse à main vide. Appuie sur le bouton de la face de tir. Pour le tir
+        suivant, laisse le levier enclenché et recommence à l’ouverture de la culasse.
+      </li>
+    </ol>
+    <p class="cbc-warning">
+      <b>Une seule chambre, une seule charge.</b> Une seconde charge risquerait de se retrouver dans le tube et de faire
+      éclater le canon. Si tu as un doute sur le contenu, vérifie le chargement avant tout nouvel essai.
+    </p>
+  </section>
+
+  <section class="cbc-survival-step" id="cbc-big-checks" data-phase="Repères">
+    <div class="cbc-step-title">
+      <span>10</span>
+      <div><h2>Trouver ce qui bloque</h2></div>
+    </div>
+    <div class="cbc-diagnosis-grid">
+      <article>
+        <b>Le bois ne revient pas</b
+        ><span
+          >Vérifie les quatre coins, les quatre côtés et le sable inséré dans le moule. Il faut ensuite une main vide
+          pour récupérer le bois.</span
+        >
+      </article>
+      <article>
+        <b>La coulée ne finit pas</b
+        ><span
+          >Vérifie le brûleur, le sens de la pompe et le tuyau au centre du sommet. Si le comparateur reste à 14,
+          attends la fin du refroidissement et vérifie qu’il ne manque pas de métal.</span
+        >
+      </article>
+      <article>
+        <b>La foreuse bute sur la pièce</b
+        ><span
+          >Fais-la reculer. Vérifie que la colonne tourne, que l’eau arrive et que la foreuse atteint les RPM du
+          roulement. Relance le roulement avant la descente.</span
+        >
+      </article>
+      <article>
+        <b>La culasse reste Unbored</b
+        ><span
+          >Compte les cases à traverser depuis la tête rentrée. Avec une case d’air et trois pièces, il faut quatre
+          tiges derrière la foreuse.</span
+        >
+      </article>
+      <article>
+        <b>Le levier ne fait rien</b
+        ><span
+          >Contrôle le type d’affût, sa hauteur et la face marteau. Cherche une pièce encore marquée <i>Unbored</i> ou
+          <i>Incomplete</i>. Vérifie aussi que les trois blocs sont reliés.</span
+        >
+      </article>
+      <article>
+        <b>La culasse ne s’ouvre pas</b
+        ><span
+          >Vérifie la mention <i>Quick-Firing</i>, garde le levier actif et clique sur le flanc à main vide. Si tu lis
+          <i>Sliding Breech</i>, coupe le levier et termine l’étape 6.</span
+        >
+      </article>
+    </div>
+    <details class="cbc-rescue">
+      <summary>J’ai reposé les trois pièces séparément. Puis-je les raccorder ?</summary>
+      <div class="cbc-rescue-body">
+        <p>
+          Oui, la fonte est soudable. Coupe le levier d’assemblage et aligne les trois pièces dans le même axe,
+          ouverture de la culasse vers l’arrière. Équipe le <b>Cannon Welder</b>.
+        </p>
+        <p>
+          Fais un clic droit sur la culasse, puis sur la chambre et confirme quand le jeu le demande. Recommence entre
+          la chambre et le tube. Vérifie les deux jonctions avant de réactiver le levier. La soudure fragilise certaines
+          pièces, d’où l’intérêt de la coulée en un seul bloc.
+        </p>
+      </div>
+    </details>
+  </section>
+
+  <section class="cbc-survival-step" id="cbc-big-sizes" data-phase="Repères">
+    <div class="cbc-step-title">
+      <span>11</span>
+      <div><h2>Comparer les autres tailles de moules</h2></div>
     </div>
     <!-- @include mould-sizes.html -->
+    <p class="cbc-note">
+      <strong>Pour revoir les gestes en vidéo</strong>, le
+      <a href="https://create-france.com/en/wiki/create-big-cannons-guide" target="_blank" rel="noopener noreferrer"
+        >guide de Create France</a
+      >
+      montre plusieurs modèles. Regarde en particulier
+      <a href="https://create-france.com/en/wiki/cannon-crafting" target="_blank" rel="noopener noreferrer">l’alésage</a
+      >,
+      <a href="https://create-france.com/en/wiki/cannon-breeches" target="_blank" rel="noopener noreferrer"
+        >les culasses</a
+      >
+      et
+      <a href="https://create-france.com/en/wiki/cannon-mount" target="_blank" rel="noopener noreferrer">les affûts</a>.
+      Pour ce modèle en fonte, garde le chargement par l’arrière de l’étape 9.
+    </p>
   </section>
 </div>
