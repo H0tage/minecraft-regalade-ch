@@ -1280,7 +1280,73 @@
 }
 
 .cbc-heat {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3px;
+  max-width: 320px;
+  margin: auto;
+  font-size: clamp(0.69rem, 1.7cqi, 0.88rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.cbc-heat span {
+  display: grid;
+  place-content: center;
+  aspect-ratio: 1;
+  background: #e5edf0;
+  color: #455962;
+  border: 1px solid #b9cdd4;
+  border-radius: 5px;
+}
+
+.cbc-heat-top span:is(:first-child, :last-child) {
+  grid-column: 2;
+}
+
+.cbc-heat .cbc-heat-fan {
+  grid-column: 1;
+  background: #315264;
+  color: white;
+  border-color: #183848;
+}
+
+.cbc-heat .cbc-heat-lava {
+  background: #ffab54;
+  color: #5e2806;
+  border-color: #bf560e;
+}
+
+.cbc-heat .cbc-heat-bars {
+  background: repeating-linear-gradient(90deg, #fff 0 6px, #d2dfe4 6px 9px);
+  color: #273d49;
+  border-color: #738892;
+}
+
+.cbc-heat .cbc-heat-air {
+  border: 2px dashed #c67835;
+  color: #864216;
+  background: #fff6ec;
+}
+
+.cbc-heat .cbc-heat-target {
+  color: #154e45;
+  background: #c3eee5;
+  border: 2px solid #469a89;
+  font-size: 1.25rem;
+}
+
+.cbc-heat span[class]:not(.cbc-heat-target)::after {
+  content: '→';
+  font-size: 1.5em;
+  line-height: 1;
+}
+
+@container (min-width: 621px) {
+  .cbc-heat:not(.cbc-heat-top) {
+    aspect-ratio: 4 / 3;
+    align-content: center;
+  }
 }
 
 .cbc-heights,

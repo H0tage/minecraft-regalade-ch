@@ -49,7 +49,7 @@
             </p>
             <p>
               <b>3 couches sur 3</b>Le <i>Very Small</i> est en place. Le trou central doit rester libre. Tu peux
-              retirer la tête du Builder et lancer la chauffe.
+              rentrer la tête du Builder et préparer la chauffe.
             </p>
             <p>
               <b>Steel Cannon Chamber</b>Les trois anneaux forment une chambre terminée. Ce nom en jeu confirme que la
@@ -230,38 +230,101 @@
   <section class="cbc-survival-step" id="cbc-acier-chauffe" data-phase="Fabriquer la chambre">
     <div class="cbc-step-title">
       <span>05</span>
-      <div><h2>Chauffer la case B et vérifier son nouveau nom</h2></div>
+      <div><h2>Faire passer l’air chaud au-dessus des anneaux</h2></div>
     </div>
-    <figure class="cbc-plan">
-      <figcaption>Vue de côté · Le souffle traverse la lave avant d’arriver sur la pièce</figcaption>
-      <div class="cbc-rail cbc-heat">
-        <span><small>En rotation</small>Encased Fan →</span>
-        <span><small>Chaleur</small>Lave →</span>
-        <span><small>Cible</small>Case B</span>
-      </div>
-      <p>Contiens la lave sur les côtés et par-dessous. Laisse le trajet du souffle dégagé.</p>
-    </figure>
+    <p>
+      Laisse les trois anneaux emboîtés en <b>B</b>. C’est le souffle du ventilateur qui les chauffe sur place. L’air
+      traverse la lave, passe entre les barreaux et arrive <strong>dans la case vide juste au-dessus de B</strong>. La
+      grille retient la lave à distance de la pièce.
+    </p>
+    <p>
+      <b>Prépare</b> un ventilateur (<i>Encased Fan</i>), une grille en fer (<i>Iron Bars</i>), un seau de lave et sept
+      blocs de pierre. Prévois une rotation continue, par exemple un axe relié à une roue à eau.
+    </p>
+    <div class="cbc-plan-pair">
+      <figure class="cbc-plan">
+        <figcaption>Vue de côté · Deux niveaux</figcaption>
+        <div class="cbc-heat" aria-hidden="true">
+          <span class="cbc-heat-fan">Ventilo</span><span class="cbc-heat-lava">Lave</span>
+          <span class="cbc-heat-bars">Grille</span><span class="cbc-heat-air">Air libre</span> <span>Pierre</span
+          ><span>Pierre</span><span>Pierre</span><span class="cbc-heat-target">B</span>
+        </div>
+        <p>En bas, les trois pierres et B sont alignés. En haut, laisse vide la case qui surplombe B.</p>
+      </figure>
+      <figure class="cbc-plan">
+        <figcaption>Vue du dessus · Niveau du ventilateur</figcaption>
+        <div class="cbc-heat cbc-heat-top" aria-hidden="true">
+          <span>Pierre</span>
+          <span class="cbc-heat-fan">Ventilo</span><span class="cbc-heat-lava">Lave</span>
+          <span class="cbc-heat-bars">Grille</span><span class="cbc-heat-air">Air libre</span>
+          <span>Pierre</span>
+        </div>
+        <p>De chaque côté de la lave, on voit le sommet d’un petit mur de deux blocs de haut.</p>
+      </figure>
+    </div>
     <ol class="cbc-numbered">
       <li>
-        La pièce doit être immobile. Installe l’<b>Encased Fan</b> de façon qu’il souffle vers B. Vérifie le sens des
-        particules avant de mettre la lave. Si le ventilateur aspire vers lui, inverse sa rotation.
+        <b>Pars de B.</b> Choisis un côté libre de la pièce et pose trois blocs de pierre en ligne droite à la même
+        hauteur que les anneaux. La première pierre touche B. Chaque case du schéma représente un bloc.
       </li>
       <li>
-        Place la lave entre le ventilateur et B. Laisse le souffle chaud atteindre la pièce pendant environ
-        <b>5 minutes</b> à vitesse normale du serveur, soit 6 000 ticks avec le réglage par défaut. La progression
-        diminue si le souffle s’arrête.
+        <b>Monte d’un niveau.</b> Sur la pierre la plus proche de B, pose la grille. Sur la plus éloignée, pose le
+        ventilateur, hélice vers la grille. Laisse la pierre du milieu libre pour la lave.
       </li>
       <li>
-        Vise la pièce. Quand le nom devient <b>Steel Cannon Chamber</b>, la chambre est prête. Récupère la lave avant de
-        démonter l’atelier. Pour déplacer la chambre jusqu’à l’affût, utilise une pioche en diamant ou en netherite avec
-        <i>Silk Touch</i>.
+        <b>Teste à sec.</b> Branche la rotation à l’arrière du ventilateur. Regarde les particules d’air. Elles doivent
+        partir de l’hélice et traverser la grille vers B. Si elles reviennent vers l’hélice, inverse la rotation.
+      </li>
+      <li>
+        <b>Ferme les côtés.</b> De chaque côté de la pierre du milieu, monte une pile de deux blocs de pierre. Regarde
+        par le haut. La case centrale doit avoir un fond en pierre et quatre côtés fermés par le ventilateur, la grille
+        et les deux piles.
+      </li>
+      <li>
+        <b>Verse la lave en dernier.</b> Depuis le dessus, vise la pierre du milieu et vide le seau. Si les particules
+        sont activées, cherche les petites flammes qui passent au-dessus de B, après la grille.
+      </li>
+      <li>
+        <b>Laisse tourner environ 5 minutes.</b> Si le souffle s’interrompt, la progression recule. Augmenter la vitesse
+        du ventilateur allonge la portée du souffle sans raccourcir la chauffe.
       </li>
     </ol>
-    <p class="cbc-note">
-      <b>Pour adapter la recette</b>, choisis les couches avant de chauffer. Ajoute un <i>Large</i> autour des trois
-      anneaux pour une chambre renforcée. Pour une chambre épaisse, ajoute encore un <i>Very Large</i> autour des quatre
-      autres. Chaque variante occupe une seule case.
+    <p class="cbc-checkpoint">
+      <b>Comment savoir si c’est prêt ?</b>
+      <span>
+        Vise les anneaux en B. Quand <i>Built Up Cannon</i> devient <strong>Steel Cannon Chamber</strong>, ta chambre
+        est terminée. Récupère la lave avec le seau avant de démonter les parois. Pour déplacer la pièce, utilise une
+        pioche en diamant ou en netherite avec <i>Silk Touch</i>.
+      </span>
     </p>
+    <details class="cbc-rescue">
+      <summary>Le ventilateur tourne depuis cinq minutes et la pièce ne change pas</summary>
+      <div class="cbc-rescue-body">
+        <p>
+          <b>Si le souffle n’arrive pas au-dessus de B</b>, vérifie que le ventilateur, la lave et la grille sont
+          alignés un bloc plus haut que les anneaux. Un bloc plein à la place des barreaux bloque l’air.
+        </p>
+        <p>
+          <b>Si l’air chaud passe bien, vérifie les anneaux.</b> Le nom <i>Built Up Cannon</i> apparaît dès le deuxième
+          anneau. Une chambre simple demande les trois tailles dans la même case. Si le <i>Very Small</i> est revenu en
+          A, récupère la lave puis refais le deuxième passage du Builder à l’étape 4.
+        </p>
+      </div>
+    </details>
+    <details class="cbc-rescue">
+      <summary>Comment chauffer un tube ou une chambre plus épaisse ?</summary>
+      <div class="cbc-rescue-body">
+        <p>
+          Garde le même montage. Choisis les couches de la pièce avant de démarrer la chauffe. Pour un tube simple,
+          place un <i>Very Small</i> percé seul en B. Pour un tube renforcé, emboîte-le dans un <i>Small</i>.
+        </p>
+        <p>
+          Pour une chambre renforcée, ajoute un <i>Large</i> autour des trois anneaux de la chambre simple. Pour une
+          chambre épaisse, ajoute encore un <i>Very Large</i> autour des quatre autres. Chaque variante occupe une seule
+          case.
+        </p>
+      </div>
+    </details>
   </section>
 
   <section class="cbc-survival-step" id="cbc-acier-pieces" data-phase="Monter le canon">
